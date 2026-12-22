@@ -59,9 +59,10 @@ with col_core:
                 st.metric("Mean burned area", f"{opt['mean_burned_area_ha']:.2f} ha", delta=f"{dv['burned_area_pct_change']:+.1f}% vs greedy", delta_color="inverse")
                 st.metric("Protected assets", f"{opt['mean_protected_assets_pct']:.1f}%", delta=f"{dv['protected_assets_pp_change']:+.2f} pp vs greedy")
                 st.metric("Violations", str(opt["total_constraint_violations"]), delta=f"{opt['containment_rate_pct']:.0f}% contained", delta_color="off")
+            holdout_name = ", ".join(core_card["splits"]["test_scenarios"])
             st.markdown(
                 f"- **Selected model:** `{sel_name}` (`{len(core_card['feature_names'])}` features, `v{core_card['feature_version']}`)\n"
-                f"- **Holdout (`plateau_crown_run`):** AUROC `{sel_tm['auroc']:.4f}` · AUPRC `{sel_tm['auprc']:.4f}` · Brier `{sel_tm['brier_score']:.4f}`\n"
+                f"- **Holdout (`{holdout_name}`):** AUROC `{sel_tm['auroc']:.4f}` · AUPRC `{sel_tm['auprc']:.4f}` · Brier `{sel_tm['brier_score']:.4f}`\n"
                 f"- **Mean containment time:** `{opt['mean_containment_time_min']:.1f} min` (`{dv['containment_time_pct_change']:+.1f}%` vs greedy)\n"
                 f"- **Mean travel distance:** `{opt['mean_travel_distance_km']:.2f} km` (`{dv['travel_distance_pct_change']:+.1f}%` vs greedy)"
             )

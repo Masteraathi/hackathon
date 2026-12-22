@@ -20,6 +20,7 @@ from fireline.core.rng import RNGManager
 from fireline.data.schemas import ScenarioBundle, WeatherStep
 from fireline.optimization.constrained import ConstrainedHungarianPlanner
 from fireline.optimization.greedy_baseline import GreedyNearestPlanner
+from fireline.optimization.rolling_horizon import RollingHorizonMPCPlanner
 from fireline.simulation.ca_kernel import PhysicsCAKernel
 from fireline.simulation.params import CAParameters
 from fireline.simulation.runner import run_simulation
@@ -96,7 +97,11 @@ def run_stress_tests(
             ("noisy_weather_sensors", scen, None, _NoisyRiskWrapper(risk_predictor, seed=seed)),
         ]
         for stress_name, stress_scen, fleet, pred in tests:
-            for planner in (GreedyNearestPlanner(), ConstrainedHungarianPlanner(use_ml=True)):
+            for planner in (
+                GreedyNearestPlanner(),
+                ConstrainedHungarianPlanner(use_ml=True),
+                RollingHorizonMPCPlanner(horizon_steps=2),
+            ):
                 run = run_simulation(
                     stress_scen,
                     planner,
@@ -105,7 +110,7 @@ def run_stress_tests(
                     ca_params=ca_params,
                     grid_spec=grid,
                     fleet=fleet,
-                    risk_predictor=pred if planner.name == "optimized_ml_hungarian" else None,
+                    risk_predictor=pred if planner.name in {"optimized_ml_hungarian", "rolling_horizon_mpc"} else None,
                 )
                 results.append(
                     {
@@ -127,18 +132,23 @@ def run_stress_tests(
     for stress_name in ("sudden_wind_shift_gust", "reduced_fleet_50pct", "noisy_weather_sensors"):
         rows_g = [r for r in results if r["stress_test"] == stress_name and r["policy_name"] == "greedy_nearest"]
         rows_o = [r for r in results if r["stress_test"] == stress_name and r["policy_name"] == "optimized_ml_hungarian"]
+        rows_m = [r for r in results if r["stress_test"] == stress_name and r["policy_name"] == "rolling_horizon_mpc"]
         if not rows_g or not rows_o:
             continue
         g_burn = float(np.mean([r["burned_area_ha"] for r in rows_g]))
         o_burn = float(np.mean([r["burned_area_ha"] for r in rows_o]))
+        m_burn = float(np.mean([r["burned_area_ha"] for r in rows_m])) if rows_m else None
         summary[stress_name] = {
             "n_scenarios": len(rows_o),
             "greedy_mean_burned_ha": round(g_burn, 2),
             "opt_mean_burned_ha": round(o_burn, 2),
+            "mpc_mean_burned_ha": round(m_burn, 2) if m_burn is not None else None,
             "burned_area_pct_change": round(100.0 * (o_burn - g_burn) / g_burn, 2) if g_burn > 0 else None,
+            "mpc_burned_area_pct_change": round(100.0 * (m_burn - g_burn) / g_burn, 2) if (m_burn is not None and g_burn > 0) else None,
             "greedy_mean_assets_pct": round(float(np.mean([r["protected_assets_pct"] for r in rows_g])), 2),
             "opt_mean_assets_pct": round(float(np.mean([r["protected_assets_pct"] for r in rows_o])), 2),
-            "total_violations": int(sum(r["constraint_violations"] for r in rows_g + rows_o)),
+            "mpc_mean_assets_pct": round(float(np.mean([r["protected_assets_pct"] for r in rows_m])), 2) if rows_m else None,
+            "total_violations": int(sum(r["constraint_violations"] for r in rows_g + rows_o + rows_m)),
         }
 
     return {

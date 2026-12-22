@@ -11,4 +11,7 @@ jsonschema>=4.18
 matplotlib>=3.8
 altair>=5.0
 streamlit>=1.52
+pydeck>=0.9
 requests>=2.31
+lightgbm>=4.0
+xgboost>=2.0

@@ -28,6 +28,7 @@ from fireline.dashboard.data_access import (
     load_verified_multilingual_alerts,
 )
 from fireline.dashboard.plots import render_fire_state_figure, render_scalar_layer_figure
+from fireline.dashboard.plots_3d import build_3d_terrain_deck
 from fireline.models.predictor import FireRiskPredictor
 from fireline.optimization.constrained import ConstrainedHungarianPlanner
 from fireline.optimization.greedy_baseline import GreedyNearestPlanner, NoInterventionPlanner
@@ -230,9 +231,15 @@ with tab_replay:
             sel_scen = st.selectbox("Scenario", scenarios_list, index=0, key="replay_scen")
             sel_policy = st.segmented_control(
                 "Policy",
-                ["no_intervention", "greedy_nearest", "optimized_ml_hungarian"],
+                ["no_intervention", "greedy_nearest", "optimized_ml_hungarian", "rolling_horizon_mpc"],
                 default="optimized_ml_hungarian",
                 key="replay_policy",
+            )
+            view_mode = st.segmented_control(
+                "Map view",
+                ["2D tactical", "3D terrain (offline)"],
+                default="2D tactical",
+                key="replay_view_mode",
             )
             sel_layer = st.selectbox(
                 "Grid layer",
@@ -278,7 +285,16 @@ with tab_replay:
     with c_view:
         fig_col, curve_col = st.columns([1.25, 1.0], gap="medium")
         with fig_col:
-            if sel_layer == "Fire state":
+            if view_mode == "3D terrain (offline)":
+                deck = build_3d_terrain_deck(
+                    replay["fire_states"][step_idx],
+                    bundle,
+                    risk_map=replay["risk_maps"][step_idx],
+                    layer_mode="ML ignition risk" if sel_layer == "ML ignition risk" else "Fire state",
+                )
+                st.pydeck_chart(deck, width="stretch", height=440)
+                st.caption("Drag to orbit · Scroll to zoom · Zero external tiles (`map_style=None`)")
+            elif sel_layer == "Fire state":
                 fig = render_fire_state_figure(
                     replay["fire_states"][step_idx],
                     bundle,
@@ -343,13 +359,14 @@ with tab_replay:
                     vmax=1.0,
                     cbar_label="Priority [0–1]",
                 )
-            st.pyplot(fig, width="stretch")
-            plt.close(fig)
+            if view_mode != "3D terrain (offline)":
+                st.pyplot(fig, width="stretch")
+                plt.close(fig)
 
         with curve_col:
             st.subheader("Burned area progression")
             curve_rows = []
-            for p_opt in ("no_intervention", "greedy_nearest", "optimized_ml_hungarian"):
+            for p_opt in ("no_intervention", "greedy_nearest", "optimized_ml_hungarian", "rolling_horizon_mpc"):
                 r_p = _get_replay(sel_scen, p_opt)
                 if r_p is None:
                     continue
@@ -365,8 +382,8 @@ with tab_replay:
                     color=alt.Color(
                         "Policy:N",
                         scale=alt.Scale(
-                            domain=["no_intervention", "greedy_nearest", "optimized_ml_hungarian"],
-                            range=["#ef476f", "#ffd166", "#2ec4b6"],
+                            domain=["no_intervention", "greedy_nearest", "optimized_ml_hungarian", "rolling_horizon_mpc"],
+                            range=["#ef476f", "#ffd166", "#2ec4b6", "#4cc9f0"],
                         ),
                     ),
                     tooltip=["Minutes", "Policy", "Burned ha"],
@@ -417,8 +434,8 @@ with tab_compare:
             color=alt.Color(
                 "policy_name:N",
                 scale=alt.Scale(
-                    domain=["no_intervention", "greedy_nearest", "hungarian_no_ml", "optimized_ml_hungarian"],
-                    range=["#ef476f", "#ffd166", "#4cc9f0", "#2ec4b6"],
+                    domain=["no_intervention", "greedy_nearest", "hungarian_no_ml", "optimized_ml_hungarian", "rolling_horizon_mpc"],
+                    range=["#ef476f", "#ffd166", "#4cc9f0", "#2ec4b6", "#57cc99"],
                 ),
             ),
             tooltip=["scenario_id", "policy_name", alt.Tooltip("burned_area_ha:Q", format=".2f")],

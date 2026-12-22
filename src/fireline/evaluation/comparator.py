@@ -15,6 +15,7 @@ from fireline.io.artifact_store import atomic_write_bytes, build_manifest
 from fireline.models.predictor import FireRiskPredictor
 from fireline.optimization.constrained import ConstrainedHungarianPlanner
 from fireline.optimization.greedy_baseline import GreedyNearestPlanner, NoInterventionPlanner
+from fireline.optimization.rolling_horizon import RollingHorizonMPCPlanner
 from fireline.simulation.params import CAParameters
 from fireline.simulation.runner import SimulationRun, run_simulation
 
@@ -46,6 +47,7 @@ def run_paired_evaluation(
         GreedyNearestPlanner(),
         ConstrainedHungarianPlanner(use_ml=False, name="hungarian_no_ml"),
         ConstrainedHungarianPlanner(use_ml=True, name="optimized_ml_hungarian"),
+        RollingHorizonMPCPlanner(horizon_steps=2, name="rolling_horizon_mpc"),
     ]
 
     records: list[dict[str, Any]] = []
@@ -77,7 +79,7 @@ def run_paired_evaluation(
             # Save compressed replay snapshots for the first seed only (keeps runs/ compact).
             if seed == seeds[0]:
                 for pname, sim_run in runs_by_policy.items():
-                    if pname not in {"no_intervention", "greedy_nearest", "optimized_ml_hungarian"}:
+                    if pname not in {"no_intervention", "greedy_nearest", "optimized_ml_hungarian", "rolling_horizon_mpc"}:
                         continue
                     key = f"{sid}__{pname}"
                     np.savez_compressed(

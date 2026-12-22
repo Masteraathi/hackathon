@@ -109,11 +109,20 @@ def _fetch_elevation_grid(
     *,
     session: requests.Session,
     batch_size: int = 100,
-    pause_seconds: float = 0.08,
+    pause_seconds: float = 1.2,
+    stride: int = 4,
 ) -> np.ndarray:
-    """Fetch Copernicus DEM GLO-90 elevation via Open-Meteo (<=100 coords/call)."""
-    lats_flat = lat_grid.reshape(-1)
-    lons_flat = lon_grid.reshape(-1)
+    """Fetch Copernicus DEM GLO-90 via Open-Meteo (<=100 coords/call) politely.
+
+    Samples a 16x16 native lattice (only 3 API calls per site) and bilinearly
+    interpolates to 64x64 via scipy.ndimage.zoom to stay well inside free-tier limits.
+    """
+    from scipy.ndimage import zoom
+
+    sub_lat = lat_grid[::stride, ::stride]
+    sub_lon = lon_grid[::stride, ::stride]
+    lats_flat = sub_lat.reshape(-1)
+    lons_flat = sub_lon.reshape(-1)
     total = len(lats_flat)
     elev_flat = np.empty(total, dtype=np.float64)
 
@@ -123,29 +132,34 @@ def _fetch_elevation_grid(
         lat_str = ",".join(f"{v:.5f}" for v in lats_flat[start:end])
         lon_str = ",".join(f"{v:.5f}" for v in lons_flat[start:end])
         resp = None
-        for attempt in range(4):
+        for attempt in range(5):
             try:
-                r = session.get(url, params={"latitude": lat_str, "longitude": lon_str}, timeout=20)
+                r = session.get(url, params={"latitude": lat_str, "longitude": lon_str}, timeout=25)
                 if r.status_code == 429:
-                    time.sleep(1.5 * (attempt + 1))
+                    time.sleep(2.5 * (attempt + 1))
                     continue
                 r.raise_for_status()
-                resp = r.json()
+                body = r.json()
+                if "elevation" not in body:
+                    time.sleep(2.5 * (attempt + 1))
+                    continue
+                resp = body
                 break
             except requests.RequestException:
-                if attempt == 3:
+                if attempt == 4:
                     raise
-                time.sleep(1.0 * (attempt + 1))
+                time.sleep(1.5 * (attempt + 1))
         if resp is None or "elevation" not in resp:
             raise RuntimeError(f"Open-Meteo elevation response invalid at batch {start}:{end}.")
         vals = resp["elevation"]
         if len(vals) != (end - start):
             raise RuntimeError(f"Expected {end - start} elevation values, got {len(vals)}.")
         elev_flat[start:end] = np.asarray(vals, dtype=np.float64)
-        if pause_seconds > 0:
+        if pause_seconds > 0 and end < total:
             time.sleep(pause_seconds)
 
-    return elev_flat.reshape(lat_grid.shape)
+    sub_elev = elev_flat.reshape(sub_lat.shape)
+    return zoom(sub_elev, zoom=(lat_grid.shape[0] / sub_elev.shape[0], lat_grid.shape[1] / sub_elev.shape[1]), order=1)
 
 
 def _fetch_hourly_weather(site: RealSiteSpec, *, session: requests.Session) -> pd.DataFrame:
@@ -311,7 +325,7 @@ def fetch_and_cache_real_sites(
                     "weather": "Weather data by Open-Meteo.com (ERA5 Historical Archive, CC BY 4.0)",
                 },
                 "layer_provenance": {
-                    "elevation_m": "real_copernicus_dem_glo90",
+                    "elevation_m": "real_copernicus_dem_glo90_16x16_bilinear_64x64",
                     "weather": "real_era5_hourly_interpolated_10min",
                     "fuel_load": "terrain_derived_proxy",
                     "moisture": "terrain_derived_proxy",

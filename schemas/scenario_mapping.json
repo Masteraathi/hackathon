@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FIRELINE Official Scenario Mapping Contract",
+  "description": "Drop-in schema contract for mapping official OOTY HACKS 2026 core simulation datasets onto THE FIRELINE 64x64 / 100m / 10min grid.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "scenario_id",
+    "source_type",
+    "grid_spec",
+    "layers",
+    "weather_columns",
+    "initial_ignitions",
+    "depots"
+  ],
+  "properties": {
+    "scenario_id": { "type": "string", "minLength": 1 },
+    "source_type": { "type": "string", "enum": ["synthetic", "official"] },
+    "grid_spec": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["rows", "cols", "cell_size_m", "step_minutes"],
+      "properties": {
+        "rows": { "type": "integer", "const": 64 },
+        "cols": { "type": "integer", "const": 64 },
+        "cell_size_m": { "type": "number", "const": 100.0 },
+        "step_minutes": { "type": "integer", "const": 10 }
+      }
+    },
+    "layers": {
+      "type": "object",
+      "required": ["elevation_m", "fuel_load", "moisture", "asset_priority"],
+      "properties": {
+        "elevation_m": { "type": "string" },
+        "fuel_load": { "type": "string" },
+        "moisture": { "type": "string" },
+        "asset_priority": { "type": "string" },
+        "road_mask": { "type": "string" },
+        "water_mask": { "type": "string" },
+        "rock_mask": { "type": "string" }
+      }
+    },
+    "weather_columns": {
+      "type": "object",
+      "required": ["step_index", "wind_speed", "wind_from_deg", "temperature", "humidity_pct", "rainfall_mm"],
+      "additionalProperties": { "type": "string" }
+    },
+    "initial_ignitions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": { "type": "integer", "minimum": 0, "maximum": 63 }
+      }
+    },
+    "depots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": { "type": "integer", "minimum": 0, "maximum": 63 }
+      }
+    }
+  }
+}

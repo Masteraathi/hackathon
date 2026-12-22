@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fireline-unified"
+version = "2.0.0"
+description = "THE FIRELINE Unified Platform — Core Mission 01 (Wildfire Simulation & Containment) + Bonus Mission 01 (THE BLACKOUT Partial Observability) + Audited Multilingual Advisories."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "pandas>=2.1",
+    "scikit-learn>=1.4",
+    "pydantic>=2.0",
+    "PyYAML>=6.0",
+    "jsonschema>=4.18",
+    "matplotlib>=3.8",
+    "altair>=5.0",
+    "streamlit>=1.35",
+]
+
+[project.optional-dependencies]
+ml = [
+    "lightgbm",
+    "xgboost",
+]
+dashboard-extra = [
+    "pydeck",
+    "pillow",
+]
+dev = [
+    "pytest",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"

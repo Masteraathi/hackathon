@@ -1,0 +1,70 @@
+# THE FIRELINE: BLACKOUT — Master Offline Configuration
+# Spatial/temporal geometry fixed per OOTY HACKS 2026 PS1_THE_BLACKOUT_Participant_Release.pdf
+
+project:
+  name: "THE FIRELINE: BLACKOUT"
+  mission: "OOTY HACKS 2026 — Mission 01 / 12th-Hour Bonus Mission (PS1)"
+  version: "1.0.0"
+  source_notice: "Synthetic benchmark only — PS1_THE_BLACKOUT_Wind_Shift_Datasets.zip"
+
+grid:
+  rows: 64
+  cols: 64
+  cell_size_m: 100.0
+  step_minutes: 10
+
+paths:
+  raw_data_dir: "data/raw"
+  processed_dir: "data/processed"
+  model_dir: "models/blackout_daid"
+  eval_dir: "runs/evaluation"
+  blind_dir: "runs/blind_submissions"
+  containment_dir: "runs/containment"
+  docs_dir: "docs/blackout"
+
+seeds:
+  master: 2026
+  cal_eval: 101
+  blind01: 201
+  blind02: 301
+  containment_seeds: [101, 202, 303]
+
+weather_filter:
+  max_valid_wind_ms: 35.0
+  min_valid_temp_c: -10.0
+  max_valid_temp_c: 55.0
+  wind_shift_detect_deg: 38.0
+  ewma_alpha_steady: 0.45
+  ewma_alpha_shift: 0.90
+  # Verified empirically on CAL01: img_met (row = y_m/100 southward, col = x_m/100 eastward)
+  # blows TOWARD (dr = +cos(wind_to_rad), dc = +sin(wind_to_rad)).
+  wind_convention: "img_met"
+
+reliability:
+  window_steps: 9
+  min_samples_for_bias: 12
+  far_field_prior_threshold: 0.02
+  anomaly_z_threshold: 2.5
+  drift_penalty_scale: 3.0
+  quality_hint_weight: 0.65
+
+particle_filter:
+  n_particles: 96
+  ess_resample_ratio: 0.65
+  observation_temperature: 0.45
+  forecast_mc_samples: 240
+  # Horizon uncertainty propagation (handles unseen wind shifts in blind 30/60-min windows)
+  forecast_wind_speed_sigma_ms: 1.25
+  forecast_wind_dir_sigma_deg: 18.0
+  forecast_shift_prob_per_step: 0.045
+  forecast_shift_mag_deg: 95.0
+  daid_calibrator_blend: 0.50
+
+containment:
+  horizon_steps: 18
+  risk_aversion_cvar_lambda: 0.45
+  uncertainty_bonus_weight: 0.20
+  asset_weight: 0.35
+  ground_slope_max: 0.65
+  retardant_strength: 0.65
+  retardant_decay_per_step: 0.05

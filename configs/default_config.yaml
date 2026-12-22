@@ -1,0 +1,44 @@
+# THE FIRELINE — Default Offline Simulation & Evaluation Configuration
+# Spatial/temporal values are fixed per OOTY HACKS 2026 PS1_1.pdf.
+# CA physical parameters are documented competition approximations pending official dataset calibration.
+
+grid:
+  rows: 64
+  cols: 64
+  cell_size_m: 100.0
+  step_minutes: 10
+
+ca_parameters:
+  p_base: 0.32
+  fuel_exponent: 0.80
+  moisture_coeff: 2.4
+  wind_c1: 0.055
+  wind_c2: 0.135
+  slope_coeff: 3.4
+  temp_ref_c: 25.0
+  temp_coeff: 0.022
+  humidity_ref_pct: 40.0
+  humidity_coeff: 0.014
+  rain_damping_coeff: 0.70
+  rain_moisture_gain: 0.022
+  diagonal_distance_factor: 0.70710678
+  burn_duration_steps: 5
+  p_max: 0.95
+  retardant_decay_per_step: 0.04
+  retardant_suppression_coeff: 4.0
+  spotting_wind_threshold_mps: 8.5
+  spotting_base_prob: 0.008
+
+evaluation:
+  master_seed: 2026
+  paired_seeds: [101, 202, 303]
+  max_steps: 36
+  policies:
+    - no_intervention
+    - greedy_nearest
+    - hungarian_no_ml
+    - optimized_ml_hungarian
+
+data:
+  source_mode: "synthetic"
+  notice: "SYNTHETIC DEMO DATA — OFFICIAL OOTY HACKS 2026 DATASET PENDING"

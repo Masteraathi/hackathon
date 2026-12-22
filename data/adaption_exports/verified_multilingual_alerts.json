@@ -1,0 +1,572 @@
+[
+  {
+    "scenario_id": "canyon_updraft",
+    "language_code": "en",
+    "language_label": "English",
+    "raw_source_tag": "en",
+    "tag_corrected": false,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 11.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 80
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "WILDFIRE ADVISORY (canyon_updraft): Simulated spread reached 11.0 hectares. Status: CONTAINED. 100.0% of priority zones remain protected. Keep access roads clear for firefighting units and follow local forest department instructions. [SIMULATION OUTPUT — NOT AN ACTIVE EMERGENCY]",
+    "briefing_response": "Understood. This is a **simulation output** labeled `canyon_updraft`, not an active emergency.\n\n**Summary of Simulation Results:**\n*   **Simulated Spread:** 11.0 hectares\n*   **Status:** CONTAINED\n*   **Priority Zones Protected:** 100.0%\n*   **Advisory:** Maintain clear access roads for firefighting units and adhere to local forest department protocols (as a precautionary measure based on the simulation scenario).\n\nNo immediate action is required as this is a synthetic exercise.",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "canyon_updraft",
+    "language_code": "hi",
+    "language_label": "Hindi (हिन्दी)",
+    "raw_source_tag": "en",
+    "tag_corrected": true,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 11.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 80
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "वानलाग सलाह (canyon_updraft): सिमुलेटेड फैलाव 11.0 हेक्टेयर तक पहुंचा। स्थिति: नियंत्रित। 100.0% प्राथमिकता वाले क्षेत्र सुरक्षित हैं। दमकल इकाइयों के लिए पहुंच मार्ग खुला रखें और स्थानीय वन विभाग के निर्देशों का पालन करें। [सिमुलेशन आउटपुट — कोई सक्रिय आपातकाल नहीं]",
+    "briefing_response": "समझ गया। यह `canyon_updraft` लेबल वाला एक **सिमुलेशन आउटपुट** है, कोई सक्रिय आपातकालीन स्थिति नहीं है।\n\n**सिमुलेशन परिणामों का सारांश:**\n*   **सिम्यूलेटेड विस्तार:** 11.0 हेक्टेयर\n*   **स्थिति:** नियंत्रित (CONTAINED)\n*   **सुरक्षित किए गए प्राथमिकता क्षेत्र:** 100.0%\n*   **सलाह:** अग्निशामक इकाइयों के लिए पहुंच मार्ग स्पष्ट रखें और स्थानीय वन विभाग के प्रोटोकॉल का पालन करें (सिमुलेशन परिदृश्य के आधार पर एक सावधानी के तौर पर)।\n\nचूंकि यह एक कृत्रिम अभ्यास है, इसलिए कोई तत्काल कार्रवाई की आवश्यकता नहीं है।",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "canyon_updraft",
+    "language_code": "ml",
+    "language_label": "Malayalam (മലയാളം)",
+    "raw_source_tag": "en",
+    "tag_corrected": true,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 11.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 80
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "വനതീ മുന്നറിയിപ്പ് (canyon_updraft): സിമുലേഷൻ പ്രകാരം തീ പടർന്നത് 11.0 ഹെക്ടറിലാണ്. നിലവിൽ: നിയന്ത്രണത്തിൽ. മുൻഗണനാ മേഖലകളിൽ 100.0% സംരക്ഷിക്കപ്പെട്ടിരിക്കുന്നു. അഗ്നിശമന സേനകൾക്ക് പ്രവേശനം ഒരുക്കുന്നതിനായി റോഡുകൾ തടസ്സമില്ലാതെ സൂക്ഷിക്കുകയും പ്രാദേശിക വനം വകുപ്പിന്റെ നിർദ്ദേശങ്ങൾ പാലിക്കുകയും ചെയ്യുക. [സിമുലേഷൻ ഔട്ട്പുട്ട് — ഇതൊരു യഥാർത്ഥ അടിയന്തര സാഹചര്യമല്ല]",
+    "briefing_response": "മനസ്സിലായി. ഇത് `canyon_updraft` എന്ന് ലേബൽ ചെയ്തിട്ടുള്ള ഒരു **സിമുലേഷൻ ഔട്ട്പുട്ട്** ആണ്, ഒരു സജീവ അടിയന്തര സാഹചര്യമല്ല.\n\n**സിമുലേഷൻ ഫലങ്ങളുടെ സംഗ്രഹം:**\n*   **സിമുലേറ്റ് ചെയ്ത വ്യാപനം:** 11.0 ഹെക്ടർ\n*   **നില:** നിയന്ത്രണവിധേയം (CONTAINED)\n*   **പരിരക്ഷിക്കപ്പെട്ട പ്രാധാന്യ മേഖലകൾ:** 100.0%\n*   **ഉപദേശം:** അഗ്നിശമന സേനകൾക്ക് വ്യക്തമായ പ്രവേശന പാതകൾ നിലനിർത്തുകയും, സിമുലേഷൻ സാഹചര്യത്തെ അടിസ്ഥാനമാക്കി മുൻകരുതൽ എന്ന നിലയിൽ പ്രാദേശിക വനം വകുപ്പിന്റെ പ്രോട്ടോക്കോളുകൾ പാലിക്കുകയും ചെയ്യുക.\n\nഇതൊരു സാങ്കൽപ്പിക പരിശീലനമായതിനാൽ ഉടൻ നടപടി എടുക്കേണ്ടതില്ല.",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "canyon_updraft",
+    "language_code": "ta",
+    "language_label": "Tamil (தமிழ்)",
+    "raw_source_tag": "en",
+    "tag_corrected": true,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 11.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 80
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "காட்டுத்தீ எச்சரிக்கை (canyon_updraft): உருவகப்படுத்தப்பட்ட பரவல் 11.0 ஹெக்டேரை அடைந்தது. நிலை: கட்டுப்படுத்தப்பட்டது. முன்னுரிமை மண்டலங்களில் 100.0% பாதுகாக்கப்பட்டுள்ளது. தீயணைப்புப் படையினருக்கான அணுகல் சாலைகளைத் தெளிவாக வைத்திருக்கவும் மற்றும் உள்ளூர் வனத்துறை வழிமுறைகளைப் பின்பற்றவும். [உருவகப்படுத்தல் வெளியீடு — இது செயலில் உள்ள அவசரநிலை அல்ல]",
+    "briefing_response": "புரிந்தது. இது ஒரு செயலில் உள்ள அவசரநிலை அல்ல, ஆனால் `canyon_updraft` எனப் பெயரிடப்பட்ட **உருவகப்படுத்தல் வெளியீடு** ஆகும்.\n\n**உருவகப்படுத்தல் முடிவுகளின் சுருக்கம்:**\n*   **உருவகப்படுத்தப்பட்ட பரவல்:** 11.0 ஹெக்டேர்\n*   **நிலை:** கட்டுப்படுத்தப்பட்டது (CONTAINED)\n*   **முன்னுரிமை மண்டலங்கள் பாதுகாக்கப்பட்டவை:** 100.0%\n*   **ஆலோசனை:** தீயணைப்பு பிரிவுகளுக்கான அணுகல் சாலைகளை தெளிவாக வைத்திருக்கவும் மற்றும் உள்ளூர் வனத்துறை நெறிமுறைகளைப் பின்பற்றவும் (உருவகப்படுத்தல் காட்சியின் அடிப்படையில் முன்னெச்சரிக்கை நடவடிக்கையாக).\n\nஇது ஒரு செயற்கைப் பயிற்சி என்பதால் உடனடி நடவடிக்கை எதுவும் தேவையில்லை.",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "canyon_updraft",
+    "language_code": "te",
+    "language_label": "Telugu (తెలుగు)",
+    "raw_source_tag": "te",
+    "tag_corrected": false,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 11.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 80
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "అగ్నిప్రమాద హెచ్చరిక (canyon_updraft): సిమ్యులేటెడ్ వ్యాప్తి 11.0 హెక్టార్లకు చేరుకుంది. స్థితి: నియంత్రణలో ఉంది. ప్రాధాన్యత ప్రాంతాలలో 100.0% రక్షించబడ్డాయి. అగ్నిమాపక దళాల కోసం ప్రవేశ రోడ్లను ఖాళీగా ఉంచండి మరియు స్థానిక అటవీ శాఖ సూచనలను పాటించండి. [సిమ్యులేషన్ అవుట్‌పుట్ — ఇది సక్రియ అత్యవసర పరిస్థితి కాదు]",
+    "briefing_response": "అర్థమైంది. ఇది ఒక సక్రియ అత్యవసర పరిస్థితి కాదు, `కాన్యన్_అప్‌డ్రాఫ్ట్` అని లేబుల్ చేయబడిన **సిమ్యులేషన్ అవుట్‌పుట్**.\n\n**సిమ్యులేషన్ ఫలితాల సారాంశం:**\n*   **సిమ్యులేటెడ్ వ్యాప్తి:** 11.0 హెక్టార్లు\n*   **స్థితి:** నియంత్రణలో ఉంది (CONTAINED)\n*   **రక్షించబడిన ప్రాధాన్యత జోన్లు:** 100.0%\n*   **సలహా:** అగ్నిమాపక దళాల కోసం ప్రవేశ రోడ్లను ఖాళీగా ఉంచండి మరియు స్థానిక అటవీ శాఖ ప్రోటోకాల్‌లను పాటించండి (సిమ్యులేషన్ సందర్భం ఆధారంగా ముందస్తు జాగ్రత్త చర్యగా).\n\nఇది ఒక కృత్రిమ అభ్యాసం కాబట్టి వెంటనే ఎటువంటి చర్య అవసరం లేదు.",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "high_moisture_baseline",
+    "language_code": "en",
+    "language_label": "English",
+    "raw_source_tag": "en",
+    "tag_corrected": false,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 0.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 50
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "WILDFIRE ADVISORY (high_moisture_baseline): Simulated spread reached 0.0 hectares. Status: CONTAINED. 100.0% of priority zones remain protected. Keep access roads clear for firefighting units and follow local forest department instructions. [SIMULATION OUTPUT — NOT AN ACTIVE EMERGENCY]",
+    "briefing_response": "**WILDFIRE ADVISORY (Simulation Output)**\n**Scenario:** `high_moisture_baseline`\n**Status:** ✅ **CONTAINED**\n**Simulated Spread:** 0.0 hectares\n**Priority Zones Protected:** 100.0%\n\n**Guidance:**\n- Keep access roads clear for firefighting units.\n- Follow instructions from your local forest department.\n\n⚠️ **Note:** This is a **simulated scenario** based on high-moisture conditions. **No active emergency exists.**",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "high_moisture_baseline",
+    "language_code": "hi",
+    "language_label": "Hindi (हिन्दी)",
+    "raw_source_tag": "en",
+    "tag_corrected": true,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 0.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 50
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "वनदहन सलाह (high_moisture_baseline): अनुकरित विस्तार 0.0 हेक्टेयर तक पहुंचा। स्थिति: नियंत्रित। 100.0% प्राथमिकता वाले क्षेत्र सुरक्षित हैं। अग्निशामक इकाइयों के लिए पहुंच मार्गों को खाली रखें और स्थानीय वन विभाग के निर्देशों का पालन करें। [सिम्युलेशन आउटपुट — कोई सक्रिय आपातकालीन स्थिति नहीं]",
+    "briefing_response": "**जंगल की आग संबंधी सलाह (सिमुलेशन आउटपुट)**\n**परिदृश्य:** `high_moisture_baseline`\n**स्थिति:** ✅ **नियंत्रित**\n**सिमुलेटेड विस्तार:** 0.0 हेक्टेयर\n**सुरक्षित किए गए प्राथमिकता क्षेत्र:** 100.0%\n\n**मार्गदर्शन:**\n- अग्निशमन इकाइयों के लिए पहुंच मार्गों को खुला रखें।\n- अपने स्थानीय वन विभाग के निर्देशों का पालन करें।\n\n⚠️ **नोट:** यह उच्च नमी वाली स्थितियों पर आधारित एक **सिमुलेटेड परिदृश्य** है। **कोई सक्रिय आपातकालीन स्थिति मौजूद नहीं है।**",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "high_moisture_baseline",
+    "language_code": "ml",
+    "language_label": "Malayalam (മലയാളം)",
+    "raw_source_tag": "en",
+    "tag_corrected": true,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 0.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 50
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "വനതീ അലേർട്ട് (high_moisture_baseline): സിമുലേറ്റഡ് വ്യാപനം 0.0 ഹെക്ടറിലെത്തി. നിലവാരം: നിയന്ത്രണത്തിൽ. മുൻഗണനാ മേഖലകളിൽ 100.0% സംരക്ഷിക്കപ്പെട്ടിരിക്കുന്നു. അഗ്നിശമന സേനകൾക്ക് പ്രവേശനം സാധ്യമാക്കുന്നതിന് ആക്സസ് റോഡുകൾ വൃത്തിയായി സൂക്ഷിക്കുകയും പ്രാദേശിക വനം വകുപ്പിന്റെ നിർദ്ദേശങ്ങൾ പാലിക്കുകയും ചെയ്യുക. [സിമുലേഷൻ ഔട്ട്പുട്ട് — ഇത് ഒരു സജീവ അടിയന്തരാവസ്ഥയല്ല]",
+    "briefing_response": "**കാട്ടുതീ മുന്നറിയിപ്പ് (സിമുലേഷൻ ഔട്ട്പുട്ട്)**\n**സാഹചര്യം:** `high_moisture_baseline`\n**നില:** ✅ **നിയന്ത്രണത്തിൽ**\n**സിമുലേറ്റ് ചെയ്ത വ്യാപനം:** 0.0 ഹെക്ടർ\n**പരിരക്ഷിക്കപ്പെട്ട പ്രാധാന്യ മേഖലകൾ:** 100.0%\n\n**നിർദ്ദേശങ്ങൾ:**\n- തീയണയ്ക്കുന്ന യൂണിറ്റുകൾക്കായി പ്രവേശന റോഡുകൾ തടസ്സമില്ലാതെ സൂക്ഷിക്കുക.\n- നിങ്ങളുടെ പ്രാദേശിക വനം വകുപ്പിന്റെ നിർദ്ദേശങ്ങൾ പാലിക്കുക.\n\n⚠️ **കുറിപ്പ്:** ഉയർന്ന ഈർപ്പം ഉള്ള സാഹചര്യത്തെ അടിസ്ഥാനമാക്കിയുള്ള ഒരു **സിമുലേറ്റ് ചെയ്ത സാഹചര്യമാണിത്**. **സജീവമായ അടിയന്തരാവസ്ഥ നിലവിലില്ല.**",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "high_moisture_baseline",
+    "language_code": "ta",
+    "language_label": "Tamil (தமிழ்)",
+    "raw_source_tag": "en",
+    "tag_corrected": true,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 0.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 50
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "காட்டுத்தீ எச்சரிக்கை (high_moisture_baseline): உருவகப்படுத்தப்பட்ட பரவல் 0.0 ஹெக்டேரை அடைந்தது. நிலை: கட்டுப்படுத்தப்பட்டது. முன்னுரிமை மண்டலங்களில் 100.0% பாதுகாக்கப்பட்டுள்ளது. தீயணைப்புப் பிரிவுகளுக்கான அணுகல் சாலைகளைத் தெளிவாக வைத்திருக்கவும் மற்றும் உள்ளூர் வனத்துறை வழிமுறைகளைப் பின்பற்றவும். [உருவகப்படுத்தல் வெளியீடு — இது செயலில் உள்ள அவசரநிலை அல்ல]",
+    "briefing_response": "**காட்டுத்தீ ஆலோசனை (உருவகப்படுத்தல் வெளியீடு)**\n**காட்சி:** `high_moisture_baseline`\n**நிலை:** ✅ **கட்டுப்படுத்தப்பட்டது**\n**உருவகப்படுத்தப்பட்ட பரவல்:** 0.0 ஹெக்டேர்\n**முன்னுரிமை மண்டலங்கள் பாதுகாக்கப்பட்டவை:** 100.0%\n\n**வழிகாட்டுதல்:**\n- தீயணைப்புப் பிரிவினருக்கான அணுகல் சாலைகளைத் தெளிவாக வைத்திருங்கள்.\n- உங்கள் உள்ளூர் வனத்துறையின் வழிமுறைகளைப் பின்பற்றுங்கள்.\n\n⚠️ **குறிப்பு:** இது அதிக ஈரப்பத நிலைகளை அடிப்படையாகக் கொண்ட **உருவகப்படுத்தப்பட்ட காட்சி** ஆகும். **எந்த உடனடி அவசர நிலையும் இல்லை.**",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "high_moisture_baseline",
+    "language_code": "te",
+    "language_label": "Telugu (తెలుగు)",
+    "raw_source_tag": "en",
+    "tag_corrected": true,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 0.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 50
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "అగ్నిప్రమాద హెచ్చరిక (high_moisture_baseline): సిమ్యులేటెడ్ వ్యాప్తి 0.0 హెక్టార్లకు చేరుకుంది. స్థితి: నియంత్రణలో ఉంది. ప్రాధాన్యత ప్రాంతాల్లో 100.0% రక్షించబడ్డాయి. అగ్నిమాపక సిబ్బంది కోసం ప్రవేశ రోడ్లను ఖాళీగా ఉంచండి మరియు స్థానిక అటవీ శాఖ సూచనలను పాటించండి. [సిమ్యులేషన్ అవుట్‌పుట్ — ఇది సక్రియ అత్యవసర పరిస్థితి కాదు]",
+    "briefing_response": "**అగ్నిప్రమాద హెచ్చరిక (సిమ్యులేషన్ ఫలితం)**\n**సందర్భం:** `high_moisture_baseline`\n**స్థితి:** ✅ **నియంత్రణలో ఉంది**\n**సిమ్యులేట్ చేయబడిన వ్యాప్తి:** 0.0 హెక్టార్లు\n**ప్రాధాన్యత కలిగిన ప్రాంతాల రక్షణ:** 100.0%\n\n**మార్గదర్శకత్వం:**\n- అగ్నిమాపక దళాల కోసం ప్రవేశ రహదారులను ఖాళీగా ఉంచండి.\n- మీ స్థానిక అటవీ శాఖ సూచనలను పాటించండి.\n\n⚠️ **గమనిక:** ఇది అధిక తేమ పరిస్థితుల ఆధారంగా రూపొందించబడిన **సిమ్యులేటెడ్ సందర్భం**. **ఎటువంటి సక్రియ అత్యవసర పరిస్థితి లేదు.**",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "multi_ignition_dry_gust",
+    "language_code": "en",
+    "language_label": "English",
+    "raw_source_tag": "en",
+    "tag_corrected": false,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 29.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 190
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "WILDFIRE ADVISORY (multi_ignition_dry_gust): Simulated spread reached 29.0 hectares. Status: CONTAINED. 100.0% of priority zones remain protected. Keep access roads clear for firefighting units and follow local forest department instructions. [SIMULATION OUTPUT — NOT AN ACTIVE EMERGENCY]",
+    "briefing_response": "This is a **simulated wildfire advisory** generated for training, planning, or scenario analysis purposes. Here's a clear breakdown:\n\n### Key Details from the Simulation:\n- **Scenario Name**: `multi_ignition_dry_gust`  \n  *(Suggests multiple fire start points under dry, windy conditions)*\n- **Simulated Spread**: 29.0 hectares  \n- **Status**: **CONTAINED**  \n- **Priority Zones Protection**: **100.0%** secured  \n- **Action Items**:  \n  - Keep access roads clear for firefighting units.  \n  - Follow instructions from local forest departments.  \n\n### Important Notice:  \n⚠️ **[SIMULATION OUTPUT — NOT AN ACTIVE EMERGENCY]**  \nThis is **not a real-world incident**. No immediate action is required beyond reviewing the scenario for preparedness, training, or operational planning.  \n\n### Recommended Next Steps (if part of a drill):  \n1. Debrief teams on containment strategies used in this scenario.  \n2. Validate road-clearance protocols for emergency vehicle access.  \n3. Update response plans based on simulated multi-ignition challenges.  \n\nLet me know if you need help interpreting simulation metrics, refining emergency protocols, or generating additional scenarios! 🔥🚒",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "multi_ignition_dry_gust",
+    "language_code": "hi",
+    "language_label": "Hindi (हिन्दी)",
+    "raw_source_tag": "hi",
+    "tag_corrected": false,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 29.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 190
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "वान दहन सलाह (multi_ignition_dry_gust): अनुकृतित विस्तार 29.0 हेक्टेयर तक पहुँचा। स्थिति: नियंत्रित। 100.0% प्राथमिकता वाले क्षेत्र सुरक्षित हैं। अग्निशमन इकाइयों के लिए पहुँच मार्ग खुला रखें और स्थानीय वन विभाग के निर्देशों का पालन करें। [सिमुलेशन आउटपुट — कोई सक्रिय आपातकालीन स्थिति नहीं]",
+    "briefing_response": "यह प्रशिक्षण, योजना या परिदृश्य विश्लेषण उद्देश्यों के लिए उत्पन्न एक **सिम्युलेटेड जंगल की आग सलाह** है। यहाँ एक स्पष्ट विवरण दिया गया है:\n\n### सिमुलेशन से मुख्य विवरण:\n- **परिदृश्य का नाम**: `multi_ignition_dry_gust`  \n  *(सुझाव देता है कि सूखी और हवादार परिस्थितियों में आग के कई शुरूआती बिंदु हैं)*\n- **सिम्युलेटेड फैलाव**: 29.0 हेक्टेयर  \n- **स्थिति**: **नियंत्रित (CONTAINED)**  \n- **प्राथमिकता वाले क्षेत्रों की सुरक्षा**: **100.0%** सुरक्षित  \n- **कार्यवाई के लिए निर्देश**:  \n  - अग्निशमन इकाइयों के लिए पहुंच सड़कों को साफ रखें।  \n  - स्थानीय वन विभागों के निर्देशों का पालन करें।  \n\n### महत्वपूर्ण सूचना:  \n⚠️ **[सिम्युलेशन आउटपुट — कोई सक्रिय आपातकालीन स्थिति नहीं]**  \nयह **वास्तविक दुनिया की घटना नहीं है**। तैयारी, प्रशिक्षण या परिचालन योजना के लिए परिदृश्य की समीक्षा करने के अलावा किसी तत्काल कार्रवाई की आवश्यकता नहीं है।  \n\n### अनुशंसित अगले कदम (यदि यह एक ड्रिल का हिस्सा है):  \n1. इस परिदृश्य में उपयोग की गई रोकथाम रणनीतियों पर टीमों के साथ चर्चा करें।  \n2. आपातकालीन वाहनों की पहुंच के लिए सड़क सफाई प्रोटोकॉल को सत्यापित करें।  \n3. सिमुलेटेड बहु-इग्निशन चुनौतियों के आधार पर प्रतिक्रिया योजनाओं को अपडेट करें।  \n\nयदि आपको सिमुलेशन मेट्रिक्स की व्याख्या करने, आपातकालीन प्रोटोकॉल को परिष्कृत करने, या अतिरिक्त परिदृश्य उत्पन्न करने में सहायता चाहिए, तो कृपया बताएं! 🔥🚒",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "multi_ignition_dry_gust",
+    "language_code": "ml",
+    "language_label": "Malayalam (മലയാളം)",
+    "raw_source_tag": "en",
+    "tag_corrected": true,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 29.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 190
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "വനത്തീ മുന്നറിയിപ്പ് (multi_ignition_dry_gust): സിമുലേഷൻ പ്രകാരം തീ 29.0 ഹെക്ടർ പ്രദേശത്തേക്ക് വ്യാപിച്ചു. നിലവിലെ സ്ഥിതി: നിയന്ത്രണവിധേയം (CONTAINED). മുൻഗണനാ മേഖലകളിൽ 100.0% സംരക്ഷിക്കപ്പെട്ടിരിക്കുന്നു. അഗ്നിശമന സേനയുടെ വാഹനങ്ങൾക്ക് തടസ്സമില്ലാതെ പോകാൻ പ്രവേശന റോഡുകൾ ഒഴിഞ്ഞിടുകയും പ്രാദേശിക വനം വകുപ്പിന്റെ നിർദ്ദേശങ്ങൾ പാലിക്കുകയും ചെയ്യുക. [സിമുലേഷൻ ഔട്ട്പുട്ട് — ഇതൊരു യഥാർത്ഥ അടിയന്തര സാഹചര്യമല്ല]",
+    "briefing_response": "ഇത് പരിശീലനം, ആസൂത്രണം അല്ലെങ്കിൽ സാഹചര്യ വിശകലന ആവശ്യങ്ങൾക്കായി തയ്യാറാക്കിയ **ഒരു സിമുലേറ്റഡ് കാട്ടുതീ മുന്നറിയിപ്പാണ്**. ഇതിന്റെ വിശദാംശങ്ങൾ താഴെ നൽകുന്നു:\n\n### സിമുലേഷനിൽ നിന്നുള്ള പ്രധാന വിവരങ്ങൾ:\n- **സാഹചര്യത്തിന്റെ പേര്**: `multi_ignition_dry_gust`  \n  *(വരണ്ട കാലാവസ്ഥയിലും ശക്തമായ കാറ്റിലും ഒന്നിലധികം ഇടങ്ങളിൽ തീ പടർന്നുപിടിക്കുന്ന സാഹചര്യത്തെ സൂചിപ്പിക്കുന്നു)*\n- **സിമുലേറ്റഡ് വ്യാപനം**: 29.0 ഹെക്ടർ  \n- **നിലവിലെ സ്ഥിതി**: **നിയന്ത്രണത്തിലാണ് (CONTAINED)**  \n- **പ്രാധാന്യമേഖലകളുടെ സംരക്ഷണം**: **100.0%** ഉറപ്പാക്കി  \n- **കൈക്കൊള്ളേണ്ട നടപടികൾ**:  \n  - അഗ്നിശമന സേനയുടെ വാഹനങ്ങൾക്ക് പ്രവേശിക്കുന്നതിന് ആക്സസ് റോഡുകൾ തടസ്സമില്ലാതെ സൂക്ഷിക്കുക.  \n  - പ്രാദേശിക വനം വകുപ്പ് നൽകുന്ന നിർദ്ദേശങ്ങൾ പാലിക്കുക.  \n\n### പ്രധാന കുറിപ്പ്:  \n⚠️ **[സിമുലേഷൻ ഔട്ട്‌പുട്ട് — ഇതൊരു യഥാർത്ഥ അടിയന്തര സാഹചര്യമല്ല]**  \nഇതൊരു **യഥാർത്ഥ സംഭവമല്ല**. തയ്യാറെടുപ്പ്, പരിശീലനം അല്ലെങ്കിൽ പ്രവർത്തന ആസൂത്രണം എന്നിവക്കായി ഈ സാഹചര്യം പരിശോധിക്കുന്നതിനപ്പുറം ഉടൻ തന്നെ യാതൊരു നടപടിയും ആവശ്യമില്ല.  \n\n### ശുപാർശ ചെയ്യുന്ന അടുത്ത ഘട്ടങ്ങൾ (ഒരു ഡ്രില്ലിന്റെ ഭാഗമാണെങ്കിൽ):  \n1. ഈ സാഹചര്യത്തിൽ ഉപയോഗിച്ച നിയന്ത്രണ തന്ത്രങ്ങളെക്കുറിച്ച് ടീമുകളുമായി ചർച്ച നടത്തുക.  \n2. അടിയന്തര വാഹനങ്ങളുടെ പ്രവേശനത്തിനായുള്ള റോഡ് ക്ലിയറൻസ് പ്രോട്ടോക്കോളുകൾ പരിശോധിക്കുക.  \n3. ഒന്നിലധികം ഇടങ്ങളിൽ തീ പടർന്ന സാഹചര്യങ്ങളെ അടിസ്ഥാനമാക്കി പ്രതികരണ പദ്ധതികൾ അപ്ഡേറ്റ് ചെയ്യുക.  \n\nസിമുലേഷൻ മെട്രിക്കുകൾ വ്യാഖ്യാനിക്കാനോ, അടിയന്തര പ്രോട്ടോക്കോളുകൾ മെച്ചപ്പെടുത്താനോ, അല്ലെങ്കിൽ കൂടുതൽ സാഹചര്യങ്ങൾ സൃഷ്ടിക്കാനോ സഹായം ആവശ്യമുണ്ടെങ്കിൽ അറിയിക്കുക! 🔥🚒",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "multi_ignition_dry_gust",
+    "language_code": "ta",
+    "language_label": "Tamil (தமிழ்)",
+    "raw_source_tag": "en",
+    "tag_corrected": true,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 29.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 190
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "காட்டுத்தீ அறிவுரை (multi_ignition_dry_gust): உருவகப்படுத்தப்பட்ட பரவல் 29.0 ஹெக்டேரை அடைந்தது. நிலை: கட்டுப்படுத்தப்பட்டது. முன்னுரிமை மண்டலங்களில் 100.0% பாதுகாக்கப்பட்டுள்ளது. தீயணைப்புப் பிரிவுகளுக்கான அணுகல் சாலைகளைத் தெளிவாக வைத்திருக்கவும் மற்றும் உள்ளூர் வனத்துறை வழிமுறைகளைப் பின்பற்றவும். [உருவகப்படுத்தல் வெளியீடு — இது செயலில் உள்ள அவசரநிலை அல்ல]",
+    "briefing_response": "இது பயிற்சி, திட்டமிடல் அல்லது சூழல் பகுப்பாய்வு நோக்கங்களுக்காக உருவாக்கப்பட்ட **செயற்கை காட்டுத்தீ ஆலோசனை** ஆகும். இதோ ஒரு தெளிவான விளக்கம்:\n\n### உருவகப்படுத்தலிலிருந்து முக்கிய விவரங்கள்:\n- **சூழல் பெயர்**: `multi_ignition_dry_gust`  \n  *(உலர்ந்த, காற்றடிக்கும் நிலையில் பல இடங்களில் தீ பிடிப்பதைக் குறிக்கிறது)*\n- **உருவகப்படுத்தப்பட்ட பரவல்**: 29.0 ஹெக்டேர்  \n- **நிலை**: **கட்டுப்படுத்தப்பட்டது**  \n- **முன்னுரிமை மண்டல பாதுகாப்பு**: **100.0%** உறுதி செய்யப்பட்டது  \n- **செயல்பாடுகள்**:  \n  - தீயணைப்புப் பிரிவுகளுக்கான அணுகல் சாலைகளை தெளிவாக வைத்திருக்கவும்.  \n  - உள்ளூர் வனத்துறையின் வழிமுறைகளைப் பின்பற்றவும்.  \n\n### முக்கிய அறிவிப்பு:  \n⚠️ **[உருவகப்படுத்தல் வெளியீடு — இது செயலில் உள்ள அவசரநிலை அல்ல]**  \nஇது **நிஜ உலக நிகழ்வு அல்ல**. தயார்நிலை, பயிற்சி அல்லது செயல்பாட்டுத் திட்டமிடலுக்காக இந்தச் சூழலை மதிப்பாய்வு செய்வதைத் தவிர, உடனடி நடவடிக்கை எதுவும் தேவையில்லை.  \n\n### பரிந்துரைக்கப்படும் அடுத்த கட்டங்கள் (ஒரு பயிற்சியின் ஒரு பகுதியாக இருந்தால்):  \n1. இந்தச் சூழலில் பயன்படுத்தப்பட்ட கட்டுப்பாட்டு உத்திகள் குறித்து அணிகளுடன் மறுஆய்வு கூட்டம் நடத்தவும்.  \n2. அவசர ஊர்திகள் செல்வதற்கான சாலை தெளிவு நெறிமுறைகளை சரிபார்க்கவும்.  \n3. உருவகப்படுத்தப்பட்ட பல-தீப்பிடிப்பு சவால்களின் அடிப்படையில் பதிலளிப்புத் திட்டங்களைப் புதுப்பிக்கவும்.  \n\nஉருவகப்படுத்தல் அளவீடுகளைப் புரிந்துகொள்ளவும், அவசரகால நெறிமுறைகளை மேம்படுத்தவும் அல்லது கூடுதல் சூழல்களை உருவாக்கவும் உதவி தேவைப்பட்டால் தெரியப்படுத்தவும்! 🔥🚒",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "multi_ignition_dry_gust",
+    "language_code": "te",
+    "language_label": "Telugu (తెలుగు)",
+    "raw_source_tag": "te",
+    "tag_corrected": false,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 29.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 190
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "అగ్నిప్రమాద హెచ్చరిక (multi_ignition_dry_gust): సిమ్యులేటెడ్ వ్యాప్తి 29.0 హెక్టార్లకు చేరుకుంది. స్థితి: నియంత్రణలో ఉంది. ప్రాధాన్యత ప్రాంతాల్లో 100.0% రక్షించబడి ఉన్నాయి. అగ్నిమాపక దళాల కోసం ప్రవేశ రోడ్లను ఖాళీగా ఉంచండి మరియు స్థానిక అటవీ శాఖ సూచనలను పాటించండి. [సిమ్యులేషన్ అవుట్‌పుట్ — ఇది సక్రియ అత్యవసర పరిస్థితి కాదు]",
+    "briefing_response": "ఇది శిక్షణ, ప్రణాళిక లేదా పరిస్థితి విశ్లేషణ ప్రయోజనాల కోసం రూపొందించబడిన **సిమ్యులేటెడ్ అడవి మంటల సలహా**. ఇక్కడ దాని స్పష్టమైన వివరణ ఉంది:\n\n### సిమ్యులేషన్ నుండి ముఖ్యమైన వివరాలు:\n- **దృశ్యం పేరు**: `multi_ignition_dry_gust`  \n  *(పొడి, గాలి వీచే పరిస్థితులలో బహుళ మంటలు ప్రారంభమయ్యాయని సూచిస్తుంది)*\n- **సిమ్యులేటెడ్ వ్యాప్తి**: 29.0 హెక్టార్లు  \n- **స్థితి**: **నియంత్రణలో ఉంది (CONTAINED)**  \n- **ప్రాధాన్యత మండలాల రక్షణ**: **100.0%** భద్రపరచబడింది  \n- **చర్యలు**:  \n  - అగ్నిమాపక దళాల కోసం ప్రవేశ రహదారులను ఖాళీగా ఉంచండి.  \n  - స్థానిక అటవీ శాఖల సూచనలను పాటించండి.  \n\n### ముఖ్య గమనిక:  \n⚠️ **[సిమ్యులేషన్ అవుట్‌పుట్ — ఇది సక్రియ అత్యవసర పరిస్థితి కాదు]**  \nఇది **వాస్తవ ప్రపంచ సంఘటన కాదు**. సిద్ధత, శిక్షణ లేదా కార్యాచరణ ప్రణాళిక కోసం ఈ దృశ్యాన్ని సమీక్షించడం తప్ప వెంటనే ఎటువంటి చర్య అవసరం లేదు.  \n\n### తదుపరి సిఫార్సు చేయబడిన చర్యలు (ఒకవేళ ఇది ఒక డ్రిల్‌లో భాగమైతే):  \n1. ఈ దృశ్యంలో ఉపయోగించిన నియంత్రణ వ్యూహాలపై బృందాలతో సమీక్ష నిర్వహించండి.  \n2. అత్యవసర వాహనాల ప్రవేశం కోసం రహదారి ఖాళీ చేయడం ప్రోటోకాల్‌లను ధృవీకరించండి.  \n3. సిమ్యులేటెడ్ బహుళ-ఇగ్నిషన్ సవాళ్ల ఆధారంగా ప్రతిస్పందన ప్రణాళికలను నవీకరించండి.  \n\nసిమ్యులేషన్ మెట్రిక్‌లను అర్థం చేసుకోవడంలో, అత్యవసర ప్రోటోకాల్‌లను మెరుగుపరచడంలో లేదా అదనపు దృశ్యాలను రూపొందించడంలో మీకు సహాయం కావాలంటే తెలియజేయండి! 🔥🚒",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "plateau_crown_run",
+    "language_code": "en",
+    "language_label": "English",
+    "raw_source_tag": "en",
+    "tag_corrected": false,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 7.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 80
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "WILDFIRE ADVISORY (plateau_crown_run): Simulated spread reached 7.0 hectares. Status: CONTAINED. 100.0% of priority zones remain protected. Keep access roads clear for firefighting units and follow local forest department instructions. [SIMULATION OUTPUT — NOT AN ACTIVE EMERGENCY]",
+    "briefing_response": "Understood. This is a **simulation output** for the scenario `plateau_crown_run`, not an active emergency.\n\n**Simulation Summary:**\n*   **Event:** Wildfire Advisory (Simulated)\n*   **Spread:** 7.0 hectares\n*   **Status:** CONTAINED\n*   **Priority Zones Protected:** 100.0%\n*   **Advisory:** Maintain clear access roads for firefighting units and adhere to local Forest Department protocols.\n\nNo real-world action is required at this time.",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "plateau_crown_run",
+    "language_code": "hi",
+    "language_label": "Hindi (हिन्दी)",
+    "raw_source_tag": "en",
+    "tag_corrected": true,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 7.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 80
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "वानलाग सलाह (plateau_crown_run): सिमुलेटेड फैलाव 7.0 हेक्टेयर तक पहुंचा। स्थिति: नियंत्रित। प्राथमिकता वाले क्षेत्रों का 100.0% हिस्सा सुरक्षित बना हुआ है। अग्निशमन इकाइयों के लिए पहुंच मार्गों को खाली रखें और स्थानीय वन विभाग के निर्देशों का पालन करें। [सिमुलेशन आउटपुट — कोई सक्रिय आपातकालीन स्थिति नहीं]",
+    "briefing_response": "समझ गया। यह `plateau_crown_run` परिदृश्य के लिए एक **सिमुलेशन आउटपुट** है, न कि कोई सक्रिय आपातकालीन स्थिति।\n\n**सिमुलेशन सारांश:**\n*   **घटना:** जंगल की आग संबंधी सलाह (सिमुलेटेड)\n*   **फैलाव:** 7.0 हेक्टेयर\n*   **स्थिति:** नियंत्रित (CONTAINED)\n*   **सुरक्षित किए गए प्राथमिकता क्षेत्र:** 100.0%\n*   **सलाह:** अग्निशमन इकाइयों के लिए पहुंच मार्गों को स्पष्ट रखें और स्थानीय वन विभाग के प्रोटोकॉल का पालन करें।\n\nवर्तमान में किसी वास्तविक कार्रवाई की आवश्यकता नहीं है।",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "plateau_crown_run",
+    "language_code": "ml",
+    "language_label": "Malayalam (മലയാളം)",
+    "raw_source_tag": "en",
+    "tag_corrected": true,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 7.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 80
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "വനതീ മുന്നറിയിപ്പ് (plateau_crown_run): സിമുലേറ്റഡ് വ്യാപനം 7.0 ഹെക്ടർ എത്തി. നിലവാരം: നിയന്ത്രണത്തിലാണ്. മുൻഗണനാ മേഖലകളിൽ 100.0% സംരക്ഷിക്കപ്പെട്ടിരിക്കുന്നു. അഗ്നിശമന സേനകൾക്ക് പ്രവേശനം ഉറപ്പാക്കാൻ റോഡുകൾ തടസ്സമില്ലാതെ വയ്ക്കുകയും പ്രാദേശിക വനം വകുപ്പിന്റെ നിർദ്ദേശങ്ങൾ പാലിക്കുകയും ചെയ്യുക. [സിമുലേഷൻ ഔട്ട്പുട്ട് — ഇത് സജീവമായ അടിയന്തര സാഹചര്യമല്ല]",
+    "briefing_response": "മനസ്സിലായി. ഇത് `plateau_crown_run` എന്ന സാഹചര്യത്തിനുള്ള ഒരു **സിമുലേഷൻ ഔട്ട്പുട്ട്** മാത്രമാണ്, യഥാർത്ഥ അടിയന്തര സാഹചര്യമല്ല.\n\n**സിമുലേഷൻ സംഗ്രഹം:**\n*   **സംഭവം:** കാട്ടുതീ മുന്നറിയിപ്പ് (സിമുലേറ്റഡ്)\n*   **വ്യാപനം:** 7.0 ഹെക്ടർ\n*   **നില:** നിയന്ത്രണത്തിൽ (CONTAINED)\n*   **പരിരക്ഷിക്കപ്പെട്ട പ്രാധാന്യ മേഖലകൾ:** 100.0%\n*   **മുന്നറിയിപ്പ്:** അഗ്നിശമന സേനകൾക്ക് വ്യക്തമായ പ്രവേശന പാതകൾ ഉറപ്പുവരുത്തുകയും പ്രാദേശിക വനംവകുപ്പ് പ്രോട്ടോക്കോളുകൾ പാലിക്കുകയും ചെയ്യുക.\n\nഇപ്പോൾ യഥാർത്ഥ ലോകത്ത് യാതൊരു നടപടിയും ആവശ്യമില്ല.",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "plateau_crown_run",
+    "language_code": "ta",
+    "language_label": "Tamil (தமிழ்)",
+    "raw_source_tag": "en",
+    "tag_corrected": true,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 7.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 80
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "காட்டுத்தீ எச்சரிக்கை (plateau_crown_run): உருவகப்படுத்தப்பட்ட பரவல் 7.0 ஹெக்டேரை அடைந்தது. நிலை: கட்டுப்பாட்டில் உள்ளது. முன்னுரிமை மண்டலங்களில் 100.0% பாதுகாக்கப்பட்டுள்ளது. தீயணைப்புப் பிரிவுகளுக்கான அணுகு சாலைகளைத் தெளிவாக வைத்திருக்கவும் மற்றும் உள்ளூர் வனத்துறை வழிமுறைகளைப் பின்பற்றவும். [உருவகப்படுத்தல் வெளியீடு — இது செயலில் உள்ள அவசரநிலை அல்ல]",
+    "briefing_response": "புரிந்தது. இது `plateau_crown_run` என்ற சூழலுக்கான **உருவகப்படுத்தல் வெளியீடு** ஆகும், இது ஒரு உண்மையான அவசரநிலை அல்ல.\n\n**உருவகப்படுத்தல் சுருக்கம்:**\n*   **நிகழ்வு:** காட்டுத்தீ ஆலோசனை (உருவகப்படுத்தப்பட்டது)\n*   **பரவல்:** 7.0 ஹெக்டேர்\n*   **நிலை:** கட்டுப்படுத்தப்பட்டது (CONTAINED)\n*   **பாதுகாக்கப்பட்ட முன்னுரிமை மண்டலங்கள்:** 100.0%\n*   **ஆலோசனை:** தீயணைப்புப் பிரிவுகளுக்கான அணுகல் சாலைகளைத் தெளிவாக வைத்திருக்கவும் மற்றும் உள்ளூர் வனத்துறை நெறிமுறைகளைப் பின்பற்றவும்.\n\nஇந்த நேரத்தில் உண்மையான உலக நடவடிக்கை எதுவும் தேவையில்லை.",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "plateau_crown_run",
+    "language_code": "te",
+    "language_label": "Telugu (తెలుగు)",
+    "raw_source_tag": "te",
+    "tag_corrected": false,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 7.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 80
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "అగ్నిప్రమాద హెచ్చరిక (plateau_crown_run): సిమ్యులేటెడ్ వ్యాప్తి 7.0 హెక్టార్లకు చేరుకుంది. స్థితి: నియంత్రణలో ఉంది. ప్రాధాన్యత ప్రాంతాల్లో 100.0% రక్షించబడ్డాయి. అగ్నిమాపక దళాల కోసం ప్రవేశ రోడ్లను ఖాళీగా ఉంచండి మరియు స్థానిక అటవీ శాఖ సూచనలను పాటించండి. [సిమ్యులేషన్ అవుట్‌పుట్ — ఇది సక్రియ అత్యవసర పరిస్థితి కాదు]",
+    "briefing_response": "అర్థమైంది. ఇది `plateau_crown_run` దృశ్యానికి సంబంధించిన **సిమ్యులేషన్ అవుట్‌పుట్**, ఇది ఏదీ అత్యవసర పరిస్థితి కాదు.\n\n**సిమ్యులేషన్ సారాంశం:**\n*   **సంఘటన:** అడవి మంటల హెచ్చరిక (సిమ్యులేటెడ్)\n*   **వ్యాప్తి:** 7.0 హెక్టార్లు\n*   **స్థితి:** నియంత్రణలో ఉంది (CONTAINED)\n*   **రక్షించబడిన ప్రాధాన్యత జోన్లు:** 100.0%\n*   **సలహా:** అగ్నిమాపక దళాల కోసం ప్రవేశ రోడ్లను ఖాళీగా ఉంచండి మరియు స్థానిక అటవీ శాఖ ప్రోటోకాల్‌లను పాటించండి.\n\nప్రస్తుతానికి వాస్తవ ప్రపంచంలో ఎటువంటి చర్య అవసరం లేదు.",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "ridge_wind_shift",
+    "language_code": "en",
+    "language_label": "English",
+    "raw_source_tag": "en",
+    "tag_corrected": false,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 0.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 70
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "WILDFIRE ADVISORY (ridge_wind_shift): Simulated spread reached 0.0 hectares. Status: CONTAINED. 100.0% of priority zones remain protected. Keep access roads clear for firefighting units and follow local forest department instructions. [SIMULATION OUTPUT — NOT AN ACTIVE EMERGENCY]",
+    "briefing_response": "This appears to be a **simulated wildfire advisory output** labeled `ridge_wind_shift`, indicating a hypothetical scenario where:\n\n- **Fire spread**: 0.0 hectares (no actual spread occurred in the simulation).  \n- **Status**: CONTAINED.  \n- **Protection level**: 100% of priority zones remain protected.  \n- **Recommendations**: Keep access roads clear for firefighting units and follow local forest department instructions.  \n- **Disclaimer**: Explicitly marked as **[SIMULATION OUTPUT — NOT AN ACTIVE EMERGENCY]**.\n\nThis type of output is typically used for training, planning, or testing emergency response systems. No real-world action is required unless accompanied by an official alert from authorized authorities.",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "ridge_wind_shift",
+    "language_code": "hi",
+    "language_label": "Hindi (हिन्दी)",
+    "raw_source_tag": "hi",
+    "tag_corrected": false,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 0.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 70
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "वानल दबाव (ridge_wind_shift): अनुकरणित विस्तार 0.0 हेक्टेयर तक पहुंचा। स्थिति: नियंत्रित। 100.0% प्राथमिकता वाले क्षेत्र सुरक्षित हैं। अग्निशामक इकाइयों के लिए पहुंच मार्गों को खुला रखें और स्थानीय वन विभाग के निर्देशों का पालन करें। [अनुकरण आउटपुट — कोई सक्रिय आपातकाल नहीं]",
+    "briefing_response": "यह एक **सिमुलेटेड जंगल की आग सलाह आउटपुट** प्रतीत होता है जिसका लेबल `ridge_wind_shift` है, जो एक काल्पनिक परिदृश्य को इंगित करता है जहाँ:\n\n- **आग का फैलाव**: 0.0 हेक्टेयर (सिमुलेशन में वास्तविक फैलाव नहीं हुआ)।\n- **स्थिति**: नियंत्रित (CONTAINED)।\n- **सुरक्षा स्तर**: प्राथमिकता वाले क्षेत्रों का 100% सुरक्षित बना हुआ है।\n- **सिफारिशें**: अग्निशामक इकाइयों के लिए पहुंच मार्गों को खाली रखें और स्थानीय वन विभाग के निर्देशों का पालन करें।\n- **अस्वीकरण**: स्पष्ट रूप से **[सिमुलेशन आउटपुट — कोई सक्रिय आपातकालीन स्थिति नहीं]** के रूप में चिह्नित।\n\nइस प्रकार का आउटपुट आमतौर पर आपातकालीन प्रतिक्रिया प्रणालियों के प्रशिक्षण, योजना या परीक्षण के लिए उपयोग किया जाता है। जब तक कि अधिकृत अधिकारियों से कोई आधिकारिक चेतावनी न मिले, तब तक किसी वास्तविक कार्रवाई की आवश्यकता नहीं है।",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "ridge_wind_shift",
+    "language_code": "ml",
+    "language_label": "Malayalam (മലയാളം)",
+    "raw_source_tag": "en",
+    "tag_corrected": true,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 0.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 70
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "വനതീ അലർട്ട് (ridge_wind_shift): സിമുലേറ്റഡ് വ്യാപനം 0.0 ഹെക്ടറിലെത്തി. നിലവാരം: നിയന്ത്രണത്തിലാണ്. മുൻഗണനാ മേഖലകളിൽ 100.0% സംരക്ഷിക്കപ്പെട്ടിരിക്കുന്നു. അഗ്നിശമന സേനകൾക്കായി പ്രവേശന പാതകൾ തടസ്സമില്ലാതെ സൂക്ഷിക്കുകയും പ്രാദേശിക വനം വകുപ്പിന്റെ നിർദ്ദേശങ്ങൾ പാലിക്കുകയും ചെയ്യുക. [സിമുലേഷൻ ഔട്ട്പുട്ട് — ഇതൊരു സജീവ അടിയന്തര സാഹചര്യമല്ല]",
+    "briefing_response": "ഇത് 'ridge_wind_shift' എന്ന് ലേബൽ ചെയ്തിട്ടുള്ള ഒരു **സാങ്കൽപ്പിക വനതീ മുന്നറിയിപ്പ് ഔട്ട്പുട്ട്** ആണ്. ഇതിൽ താഴെ പറയുന്ന കാര്യങ്ങൾ സൂചിപ്പിക്കുന്നു:\n\n- **തീ പടരൽ**: 0.0 ഹെക്ടർ (സാങ്കൽപ്പിക പരിശോധനയിൽ യഥാർത്ഥത്തിൽ തീ പടർന്നിട്ടില്ല).\n- **നിലവിലെ സ്ഥിതി**: നിയന്ത്രണവിധേയം (CONTAINED).\n- **സംരക്ഷണ നിലവാരം**: മുൻഗണനാ മേഖലകളിൽ 100% സംരക്ഷണം ഉറപ്പുവരുത്തിയിട്ടുണ്ട്.\n- **ശുപാർശകൾ**: അഗ്നിശമന സേനകൾക്ക് പ്രവേശനം സുഗമമാക്കാൻ റോഡുകൾ തടസ്സമില്ലാതെ സൂക്ഷിക്കുകയും പ്രാദേശിക വനംവകുപ്പിന്റെ നിർദ്ദേശങ്ങൾ പാലിക്കുകയും ചെയ്യുക.\n- **നിരാകരണം**: ഇത് വ്യക്തമായി **[സാങ്കൽപ്പിക ഔട്ട്പുട്ട് — ഇതൊരു യഥാർത്ഥ അടിയന്തരാവസ്ഥയല്ല]** എന്ന് അടയാളപ്പെടുത്തിയിരിക്കുന്നു.\n\nപരിശീലനം, ആസൂത്രണം അല്ലെങ്കിൽ അടിയന്തര പ്രതികരണ സംവിധാനങ്ങളുടെ പരിശോധന എന്നിവയ്ക്കാണ് സാധാരണയായി ഇത്തരം ഔട്ട്പുട്ടുകൾ ഉപയോഗിക്കുന്നത്. അധികൃതർ പുറപ്പെടുവിക്കുന്ന ഔദ്യോഗിക മുന്നറിയിപ്പോടൊപ്പമല്ലെങ്കിൽ യാതൊരു യഥാർത്ഥ നടപടിയും ആവശ്യമില്ല.",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "ridge_wind_shift",
+    "language_code": "ta",
+    "language_label": "Tamil (தமிழ்)",
+    "raw_source_tag": "en",
+    "tag_corrected": true,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 0.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 70
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "காட்டுத்தீ எச்சரிக்கை (ridge_wind_shift): உருவகப்படுத்தப்பட்ட பரவல் 0.0 ஹெக்டேரை அடைந்தது. நிலை: கட்டுப்படுத்தப்பட்டது. முன்னுரிமை மண்டலங்களில் 100.0% பாதுகாக்கப்பட்டுள்ளது. தீயணைப்புப் பிரிவுகளுக்கான அணுகல் சாலைகளைத் தெளிவாக வைத்திருக்கவும் மற்றும் உள்ளூர் வனத்துறை வழிமுறைகளைப் பின்பற்றவும். [உருவகப்படுத்தல் வெளியீடு — இது செயலில் உள்ள அவசரநிலை அல்ல]",
+    "briefing_response": "இது `ridge_wind_shift` என்று குறிக்கப்பட்ட ஒரு **சோதனை காட்டுத்தீ அறிவுரை வெளியீடு** ஆகும். இதன் விவரங்கள்:\n\n- **தீ பரவல்**: 0.0 ஹெக்டேர் (சோதனையில் உண்மையான தீ பரவல் இல்லை).\n- **நிலை**: கட்டுப்படுத்தப்பட்டது (CONTAINED).\n- **பாதுகாப்பு நிலை**: முன்னுரிமை மண்டலங்களில் 100% பாதுகாக்கப்பட்டுள்ளது.\n- **பரிந்துரைகள்**: தீயணைப்பு படையினருக்கான அணுகு சாலைகளைத் தெளிவாக வைத்திருக்கவும் மற்றும் உள்ளூர் வனத்துறை வழிமுறைகளைப் பின்பற்றவும்.\n- **நிராகரிப்பு**: இது தெளிவாக **[சோதனை வெளியீடு — இது உண்மையான அவசரநிலை அல்ல]** என்று குறிக்கப்பட்டுள்ளது.\n\nஇந்த வகையான வெளியீடு பொதுவாக அவசரகால பதிலளிப்பு அமைப்புகளுக்கான பயிற்சி, திட்டமிடல் அல்லது சோதனைக்காகப் பயன்படுத்தப்படுகிறது. அதிகாரப்பூர்வ அங்கீகாரம் பெற்ற அதிகாரிகளிடமிருந்து வரும் உத்தியோகபூர்வ எச்சரிக்கையுடன் இது வராவிட்டால், உண்மையான உலகில் எந்த நடவடிக்கையும் தேவையில்லை.",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "ridge_wind_shift",
+    "language_code": "te",
+    "language_label": "Telugu (తెలుగు)",
+    "raw_source_tag": "en",
+    "tag_corrected": true,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 0.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 70
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "అగ్నిప్రమాద హెచ్చరిక (ridge_wind_shift): సిములేటెడ్ వ్యాప్తి 0.0 హెక్టార్లకు చేరుకుంది. స్థితి: నియంత్రణలో ఉంది. ప్రాధాన్యత జోన్లలో 100.0% రక్షించబడ్డాయి. అగ్నిమాపక సిబ్బంది కోసం ప్రవేశ రోడ్లను ఖాళీగా ఉంచండి మరియు స్థానిక అటవీ శాఖ సూచనలను పాటించండి. [సిములేషన్ అవుట్‌పుట్ — ఇది సక్రియ అత్యవసర పరిస్థితి కాదు]",
+    "briefing_response": "ఇది `ridge_wind_shift` అని లేబుల్ చేయబడిన **సిమ్యులేటెడ్ అగ్నిప్రమాద హెచ్చరిక అవుట్‌పుట్**, ఇది ఈ క్రింది విధమైన పరికల్పిత సన్నివేశాన్ని సూచిస్తుంది:\n\n- **అగ్ని వ్యాప్తి**: 0.0 హెక్టార్లు (సిమ్యులేషన్‌లో వాస్తవ వ్యాప్తి జరగలేదు).\n- **స్థితి**: నియంత్రణలో ఉంది (CONTAINED).\n- **రక్షణ స్థాయి**: ప్రాధాన్యత జోన్లలో 100% రక్షించబడి ఉన్నాయి.\n- **సిఫార్సులు**: అగ్నిమాపక దళాల కోసం ప్రవేశ రహదారులను ఖాళీగా ఉంచండి మరియు స్థానిక అటవీ శాఖ సూచనలను పాటించండి.\n- **డిస్క్లెయిమర్**: స్పష్టంగా **[సిమ్యులేషన్ అవుట్‌పుట్ — ఇది సక్రియ అత్యవసర పరిస్థితి కాదు]** అని గుర్తించబడింది.\n\nఈ రకమైన అవుట్‌పుట్ సాధారణంగా అత్యవసర స్పందన వ్యవస్థల శిక్షణ, ప్రణాళిక లేదా పరీక్ష కోసం ఉపయోగించబడుతుంది. అధికారిక అధికారుల నుండి వచ్చిన అధికారిక హెచ్చరికతో పాటు లేనంత వరకు వాస్తవ ప్రపంచంలో ఎటువంటి చర్య అవసరం లేదు.",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "valley_asset_threat",
+    "language_code": "en",
+    "language_label": "English",
+    "raw_source_tag": "en",
+    "tag_corrected": false,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 10.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 130
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "WILDFIRE ADVISORY (valley_asset_threat): Simulated spread reached 10.0 hectares. Status: CONTAINED. 100.0% of priority zones remain protected. Kindly keep access roads clear for firefighting units and follow instructions from the local Forest Department. [SIMULATION OUTPUT — NOT AN ACTIVE EMERGENCY]",
+    "briefing_response": "Understood. This is a **simulated wildfire advisory** for the `valley_asset_threat` scenario.\n\n**Key Simulation Details:**\n*   **Spread:** 10.0 hectares (simulated).\n*   **Status:** CONTAINED.\n*   **Protection Level:** 100.0% of priority zones remain protected.\n*   **Action Items (Simulation Context):** Maintain clear access roads for firefighting units and adhere to local forest department protocols.\n*   **Disclaimer:** This is **NOT** an active emergency; it is a simulation output for training or planning purposes.\n\nNo real-world action is required at this time.",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "valley_asset_threat",
+    "language_code": "hi",
+    "language_label": "Hindi (हिन्दी)",
+    "raw_source_tag": "hi",
+    "tag_corrected": false,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 10.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 130
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "वाइल्डफायर सलाह (valley_asset_threat): अनुकरणित फैलाव 10.0 हेक्टेयर तक पहुंच गया है। स्थिति: नियंत्रित। 100.0% प्राथमिकता वाले क्षेत्र सुरक्षित हैं। अग्निशमन इकाइयों के लिए पहुंच मार्ग खुला रखें और स्थानीय वन विभाग के निर्देशों का पालन करें। [अनुकरण आउटपुट — कोई सक्रिय आपातकालीन स्थिति नहीं]",
+    "briefing_response": "समझ गया। यह `valley_asset_threat` परिदृश्य के लिए एक **सिमुलेटेड जंगल की आग सलाह** है।\n\n**मुख्य सिमुलेशन विवरण:**\n*   **फैलाव:** 10.0 हेक्टेयर (सिमुलेटेड)।\n*   **स्थिति:** नियंत्रित (CONTAINED)।\n*   **सुरक्षा स्तर:** प्राथमिकता वाले क्षेत्रों का 100.0% सुरक्षित बना हुआ है।\n*   **कार्य सूची (सिमुलेशन संदर्भ):** अग्निशमन इकाइयों के लिए पहुंच मार्गों को स्पष्ट रखें और स्थानीय वन विभाग के प्रोटोकॉल का पालन करें।\n*   **अस्वीकरण:** यह कोई **सक्रिय आपातकालीन स्थिति नहीं** है; यह प्रशिक्षण या योजना उद्देश्यों के लिए एक सिमुलेशन आउटपुट है।\n\nवर्तमान में किसी वास्तविक कार्रवाई की आवश्यकता नहीं है।",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "valley_asset_threat",
+    "language_code": "ml",
+    "language_label": "Malayalam (മലയാളം)",
+    "raw_source_tag": "en",
+    "tag_corrected": true,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 10.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 130
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "വനതീ അലേർട്ട് (valley_asset_threat): സിമുലേറ്റഡ് വ്യാപനം 10.0 ഹെക്ടറിലെത്തി. നിലവാരം: നിയന്ത്രിതം. മുൻഗണനാ മേഖലകളിൽ 100.0% സംരക്ഷിക്കപ്പെട്ടിരിക്കുന്നു. അഗ്നിശമന സേനകൾക്കായി പ്രവേശന പാതകൾ തടസ്സമില്ലാതെ സൂക്ഷിക്കുകയും പ്രാദേശിക വനം വകുപ്പിന്റെ നിർദ്ദേശങ്ങൾ പാലിക്കുകയും ചെയ്യുക. [സിമുലേഷൻ ഔട്ട്പുട്ട് — ഇതൊരു സജീവ അടിയന്തര സാഹചര്യമല്ല]",
+    "briefing_response": "മനസ്സിലായി. ഇത് `valley_asset_threat` സാഹചര്യത്തിനുള്ള ഒരു **സമുലേഖിത വനതീ മുന്നറിയിപ്പാണ്**.\n\n**പ്രധാന സമുലേഖ വിവരങ്ങൾ:**\n*   **വ്യാപനം:** 10.0 ഹെക്ടർ (സമുലേഖിതം).\n*   **നില:** നിയന്ത്രണവിധേയം (CONTAINED).\n*   **സംരക്ഷണ നില:** മുൻഗണനാ മേഖലകളിൽ 100.0% സംരക്ഷിക്കപ്പെട്ടിരിക്കുന്നു.\n*   **പ്രവർത്തന ഇനങ്ങൾ (സമുലേഖ സാഹചര്യം):** അഗ്നിശമന സേനകൾക്ക് വ്യക്തമായ പ്രവേശന പാതകൾ നിലനിർത്തുകയും പ്രാദേശിക വനം വകുപ്പ് പ്രോട്ടോക്കോളുകൾ പാലിക്കുകയും ചെയ്യുക.\n*   **ഉത്തരവാദിത്തം നിരസിക്കൽ:** ഇത് ഒരു സജീവ അടിയന്തര സാഹചര്യം **അല്ല**; ഇത് പരിശീലന അല്ലെങ്കിൽ ആസൂത്രണ ആവശ്യങ്ങൾക്കുള്ള ഒരു സമുലേഖ ഔട്ട്പുട്ട് മാത്രമാണ്.\n\nഈ സമയത്ത് യഥാർത്ഥ ലോകത്ത് কোনো പ്രവർത്തനവും ആവശ്യമില്ല.",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "valley_asset_threat",
+    "language_code": "ta",
+    "language_label": "Tamil (தமிழ்)",
+    "raw_source_tag": "ta",
+    "tag_corrected": false,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 10.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 130
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "காட்டுத்தீ ஆலோசனை (valley_asset_threat): உருவகப்படுத்தப்பட்ட பரவல் 10.0 ஹெக்டேரை அடைந்தது. நிலை: கட்டுப்படுத்தப்பட்டது. முன்னுரிமை மண்டலங்களில் 100.0% பாதுகாக்கப்பட்டுள்ளது. தீயணைப்பு பிரிவுகளுக்கான அணுகல் சாலைகளை தெளிவாக வைத்திருங்கள் மற்றும் உள்ளூர் வனத்துறை வழிமுறைகளைப் பின்பற்றவும். [உருவகப்படுத்தல் வெளியீடு — இது செயலில் உள்ள அவசரநிலை அல்ல]",
+    "briefing_response": "புரிந்தது. இது `valley_asset_threat` சூழலுக்கான **செயற்கை காட்டுத்தீ ஆலோசனை** ஆகும்.\n\n**முக்கிய உருவகப்படுத்தல் விவரங்கள்:**\n*   **பரவல்:** 10.0 ஹெக்டேர் (உருவகப்படுத்தப்பட்டது).\n*   **நிலை:** கட்டுப்படுத்தப்பட்டது (CONTAINED).\n*   **பாதுகாப்பு நிலை:** முன்னுரிமை மண்டலங்களில் 100.0% பாதுகாக்கப்பட்டுள்ளது.\n*   **செயல் உருப்படிகள் (உருவகப்படுத்தல் சூழல்):** தீயணைப்புப் பிரிவுகளுக்கான அணுகல் சாலைகளைத் தெளிவாக வைத்திருக்கவும் மற்றும் உள்ளூர் வனத்துறை நெறிமுறைகளைப் பின்பற்றவும்.\n*   **நிராகரிப்பு:** இது ஒரு **செயலில் உள்ள அவசரநிலை அல்ல**; இது பயிற்சி அல்லது திட்டமிடல் நோக்கங்களுக்கான உருவகப்படுத்தல் வெளியீடு ஆகும்.\n\nஇந்த நேரத்தில் உண்மையான உலக நடவடிக்கை எதுவும் தேவையில்லை.",
+    "human_review_required": true
+  },
+  {
+    "scenario_id": "valley_asset_threat",
+    "language_code": "te",
+    "language_label": "Telugu (తెలుగు)",
+    "raw_source_tag": "te",
+    "tag_corrected": false,
+    "source_type": "synthetic_localized_via_adaption_labs",
+    "ground_truth": {
+      "burned_area_ha": 10.0,
+      "protected_assets_pct": 100.0,
+      "contained": true,
+      "containment_time_min": 130
+    },
+    "numeric_audit_ok": true,
+    "unexpected_numbers": [],
+    "alert_text": "అగ్నిప్రమాద హెచ్చరిక (valley_asset_threat): సిమ్యులేటెడ్ వ్యాప్తి 10.0 హెక్టార్లకు చేరుకుంది. స్థితి: నియంత్రణలో ఉంది. ప్రాధాన్యత జోన్లలో 100.0% రక్షించబడ్డాయి. అగ్నిమాపక సిబ్బంది కోసం ప్రవేశ రోడ్లను ఖాళీగా ఉంచండి మరియు స్థానిక అటవీ శాఖ సూచనలను పాటించండి. [సిమ్యులేషన్ అవుట్‌పుట్ — ఇది సక్రియ అత్యవసర పరిస్థితి కాదు]",
+    "briefing_response": "అర్థమైంది. ఇది `valley_asset_threat` దృశ్యానికి సంబంధించిన **సిమ్యులేటెడ్ అగ్నిప్రమాద హెచ్చరిక**.\n\n**ముఖ్యమైన సిమ్యులేషన్ వివరాలు:**\n*   **వ్యాప్తి:** 10.0 హెక్టార్లు (సిమ్యులేటెడ్).\n*   **స్థితి:** నియంత్రణలో ఉంది (CONTAINED).\n*   **రక్షణ స్థాయి:** ప్రాధాన్యత ఉన్న ప్రాంతాల్లో 100.0% రక్షించబడ్డాయి.\n*   **చర్యలు (సిమ్యులేషన్ సందర్భం):** అగ్నిమాపక దళాల కోసం ప్రవేశ రోడ్లను స్పష్టంగా ఉంచండి మరియు స్థానిక అటవీ శాఖ ప్రోటోకాల్‌లను పాటించండి.\n*   **డిస్క్లైమర్:** ఇది **వాస్తవ అత్యవసర పరిస్థితి కాదు**; ఇది శిక్షణ లేదా ప్రణాళిక ప్రయోజనాల కోసం రూపొందించిన సిమ్యులేషన్ అవుట్‌పుట్ మాత్రమే.\n\nప్రస్తుతం వాస్తవ ప్రపంచంలో ఎటువంటి చర్య అవసరం లేదు.",
+    "human_review_required": true
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "source_adapter_archive": "adaption_qwen3_6_35b_a3b_multilingual_alert_seeds_5a48d6e4.tgz",
+  "source_adapter_sha256": "5d4195e47a89b3f48a1ca591ea028822ba357b988aa4635d2918403c66ee49a0",
+  "source_adapter_size_bytes": 54760210,
+  "archive_compression": "zstandard_tar (.tar.zst)",
+  "peft_type": "LORA",
+  "base_model_required": "togethercomputer/Qwen3.6-35B-A3B_bnb_4bit_t",
+  "adapter_weights_included_in_archive": true,
+  "base_model_weights_included_in_archive": false,
+  "offline_runnable_on_rtx3050_6gb": false,
+  "offline_reason": "Requires 35B 4-bit base model (~20+ GB memory); local machine has 15.2 GB RAM / 6 GB VRAM.",
+  "lora_r": 64,
+  "lora_alpha": 128,
+  "lora_dropout": 0.0,
+  "target_modules": [
+    "k_proj",
+    "o_proj",
+    "v_proj",
+    "q_proj"
+  ],
+  "num_train_epochs": 5,
+  "global_steps": 880,
+  "train_batch_size": 1,
+  "eval_loss_curve": [
+    {
+      "step": 176,
+      "epoch": 1.0,
+      "eval_loss": 0.669006
+    },
+    {
+      "step": 352,
+      "epoch": 2.0,
+      "eval_loss": 0.658142
+    },
+    {
+      "step": 528,
+      "epoch": 3.0,
+      "eval_loss": 0.653625
+    },
+    {
+      "step": 704,
+      "epoch": 4.0,
+      "eval_loss": 0.65155
+    },
+    {
+      "step": 880,
+      "epoch": 5.0,
+      "eval_loss": 0.650818
+    }
+  ],
+  "augmented_dataset_file": "multilingual_alert_seeds.jsonl (augmented).json",
+  "augmented_dataset_sha256": "5dc7233d3c67a17e3d8558617ba6a5f141067e6c90c92bd24f167d4f7e35ba2c",
+  "augmented_dataset_size_bytes": 152610148,
+  "augmented_total_rows": 19999,
+  "expand_row_source_breakdown": {
+    "domain-diversity": 9982,
+    "domain-specific": 9982,
+    "original": 35
+  },
+  "domain_breakdown": {
+    "science": 9423,
+    "geography": 1997,
+    "animal-nature": 1997,
+    "code": 1008,
+    "writing-editing-communication": 998,
+    "how-to": 998,
+    "medical": 995,
+    "governance": 559,
+    "corporate-business": 501,
+    "technology": 500,
+    "academic-education": 499,
+    "language": 488,
+    "None": 35,
+    "agriculture": 1
+  },
+  "original_wildfire_rows_found": 35,
+  "deduplicated_verified_alerts": 30,
+  "duplicates_removed": 5,
+  "stale_language_tags_corrected": 16,
+  "languages_present": [
+    "en",
+    "hi",
+    "ml",
+    "ta",
+    "te"
+  ],
+  "languages_missing_vs_requested": [
+    "kn"
+  ],
+  "all_numeric_audits_passed": true,
+  "quality_caution": "99.82% (19,964 / 19,999 rows) of the augmented dataset is off-domain general filler (science, geography, medical, code, etc.). Only the 30 deduplicated multilingual FIRELINE alerts are integrated into THE FIRELINE offline dashboard. Translations are marked for human review."
+}

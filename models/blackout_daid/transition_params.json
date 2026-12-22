@@ -1,0 +1,22 @@
+{
+  "intercept": -2.037713235761316,
+  "coef_fuel": 3.1058276811362195,
+  "coef_moisture": -5.176858289638901,
+  "coef_tan_slope": 2.4690261547680454,
+  "coef_wind_toward": 0.12258820661352006,
+  "coef_is_diag": -0.36602830583076584,
+  "burn_duration_steps": 6,
+  "b0_calibration_shift": -0.22,
+  "wind_convention": "img_met",
+  "cv_metrics": {
+    "n_rows": 11700,
+    "n_scenarios": 120,
+    "cv_scheme": "5-fold GroupKFold by scenario_id",
+    "logistic_oof_auroc": 0.83273,
+    "logistic_oof_logloss": 0.37094,
+    "logistic_oof_brier": 0.1165,
+    "hgb_oof_auroc": 0.81909,
+    "hgb_oof_logloss": 0.38506,
+    "hgb_oof_brier": 0.12026
+  }
+}

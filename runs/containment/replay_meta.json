@@ -1,0 +1,3126 @@
+{
+  "CAL01__greedy_nearest": [
+    {
+      "step": 2,
+      "wind_speed_mps": 6.46,
+      "wind_from_deg": 68.0,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            0,
+            0
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            0,
+            63
+          ],
+          "cap": 10,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            63,
+            0
+          ],
+          "cap": 12,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            63,
+            63
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            0,
+            32
+          ],
+          "cap": 14,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            32,
+            0
+          ],
+          "cap": 9,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        }
+      ],
+      "burned_ha": 2.0
+    },
+    {
+      "step": 4,
+      "wind_speed_mps": 6.5,
+      "wind_from_deg": 67.9,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            0,
+            0
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            0,
+            63
+          ],
+          "cap": 10,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            63,
+            0
+          ],
+          "cap": 12,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            63,
+            63
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            0,
+            32
+          ],
+          "cap": 14,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            32,
+            0
+          ],
+          "cap": 9,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        }
+      ],
+      "burned_ha": 4.0
+    },
+    {
+      "step": 6,
+      "wind_speed_mps": 6.57,
+      "wind_from_deg": 69.3,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            0,
+            0
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            0,
+            63
+          ],
+          "cap": 10,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            63,
+            0
+          ],
+          "cap": 12,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            63,
+            63
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            0,
+            32
+          ],
+          "cap": 14,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            32,
+            0
+          ],
+          "cap": 9,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        }
+      ],
+      "burned_ha": 9.0
+    },
+    {
+      "step": 8,
+      "wind_speed_mps": 6.64,
+      "wind_from_deg": 70.2,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            0,
+            0
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            0,
+            63
+          ],
+          "cap": 10,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            63,
+            0
+          ],
+          "cap": 12,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            63,
+            63
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            0,
+            32
+          ],
+          "cap": 14,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            32,
+            0
+          ],
+          "cap": 9,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        }
+      ],
+      "burned_ha": 19.0
+    },
+    {
+      "step": 10,
+      "wind_speed_mps": 6.72,
+      "wind_from_deg": 70.6,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            0,
+            0
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            0,
+            63
+          ],
+          "cap": 10,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            63,
+            0
+          ],
+          "cap": 12,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            63,
+            63
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            0,
+            32
+          ],
+          "cap": 14,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            32,
+            0
+          ],
+          "cap": 9,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        }
+      ],
+      "burned_ha": 34.0
+    },
+    {
+      "step": 12,
+      "wind_speed_mps": 6.78,
+      "wind_from_deg": 71.6,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            6,
+            6
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            27,
+            23
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            5,
+            58
+          ],
+          "cap": 10,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            31,
+            33
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            58,
+            4
+          ],
+          "cap": 12,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            31,
+            27
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            56,
+            58
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            32,
+            29
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            4,
+            29
+          ],
+          "cap": 14,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            25,
+            27
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            31,
+            8
+          ],
+          "cap": 9,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            29,
+            26
+          ]
+        }
+      ],
+      "burned_ha": 50.0
+    },
+    {
+      "step": 14,
+      "wind_speed_mps": 6.88,
+      "wind_from_deg": 72.3,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            18,
+            18
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            23,
+            24
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            15,
+            50
+          ],
+          "cap": 10,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            30,
+            33
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            47,
+            8
+          ],
+          "cap": 12,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            29,
+            21
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            43,
+            44
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            32,
+            32
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            15,
+            28
+          ],
+          "cap": 14,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            24,
+            26
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            27,
+            21
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            26,
+            22
+          ]
+        }
+      ],
+      "burned_ha": 65.0
+    },
+    {
+      "step": 16,
+      "wind_speed_mps": 7.01,
+      "wind_from_deg": 72.7,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            22,
+            23
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            21,
+            24
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            25,
+            41
+          ],
+          "cap": 10,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            30,
+            34
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            38,
+            15
+          ],
+          "cap": 12,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            29,
+            22
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            33,
+            32
+          ],
+          "cap": 5,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            32,
+            31
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            21,
+            27
+          ],
+          "cap": 13,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            22,
+            27
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            27,
+            23
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            27,
+            24
+          ]
+        }
+      ],
+      "burned_ha": 77.0
+    },
+    {
+      "step": 18,
+      "wind_speed_mps": 7.23,
+      "wind_from_deg": 72.7,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            22,
+            24
+          ],
+          "cap": 4,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            22,
+            25
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            28,
+            35
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            29,
+            34
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            29,
+            20
+          ],
+          "cap": 11,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            29,
+            21
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            33,
+            30
+          ],
+          "cap": 3,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            33,
+            29
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            25,
+            27
+          ],
+          "cap": 11,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            26,
+            28
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            26,
+            24
+          ],
+          "cap": 4,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            26,
+            25
+          ]
+        }
+      ],
+      "burned_ha": 74.0
+    },
+    {
+      "step": 20,
+      "wind_speed_mps": 7.33,
+      "wind_from_deg": 72.7,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            22,
+            26
+          ],
+          "cap": 2,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            23,
+            27
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            28,
+            33
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            29,
+            32
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            29,
+            20
+          ],
+          "cap": 9,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            30,
+            20
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            32,
+            29
+          ],
+          "cap": 1,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            31,
+            28
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            24,
+            28
+          ],
+          "cap": 9,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            24,
+            29
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            25,
+            24
+          ],
+          "cap": 2,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            25,
+            25
+          ]
+        }
+      ],
+      "burned_ha": 67.0
+    },
+    {
+      "step": 22,
+      "wind_speed_mps": 8.37,
+      "wind_from_deg": 110.0,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            22,
+            29
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "DEPLETED",
+          "target": [
+            21,
+            30
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            27,
+            33
+          ],
+          "cap": 4,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            26,
+            32
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            30,
+            20
+          ],
+          "cap": 7,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            31,
+            20
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            37,
+            34
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            63,
+            63
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            31,
+            25
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            32,
+            26
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            33,
+            27
+          ],
+          "cap": 1,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            34,
+            27
+          ]
+        }
+      ],
+      "burned_ha": 72.0
+    },
+    {
+      "step": 24,
+      "wind_speed_mps": 8.37,
+      "wind_from_deg": 110.0,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            13,
+            16
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            0,
+            0
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            23,
+            31
+          ],
+          "cap": 2,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            22,
+            30
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            31,
+            20
+          ],
+          "cap": 5,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            32,
+            20
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            51,
+            48
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            63,
+            63
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            32,
+            24
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            33,
+            23
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            31,
+            20
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            32,
+            0
+          ]
+        }
+      ],
+      "burned_ha": 77.0
+    },
+    {
+      "step": 26,
+      "wind_speed_mps": 9.6,
+      "wind_from_deg": 185.5,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            3,
+            3
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            0,
+            0
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            32,
+            25
+          ],
+          "cap": 1,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            33,
+            24
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            32,
+            19
+          ],
+          "cap": 3,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            31,
+            18
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            62,
+            62
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            63,
+            63
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            34,
+            25
+          ],
+          "cap": 4,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            35,
+            26
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            32,
+            5
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            32,
+            0
+          ]
+        }
+      ],
+      "burned_ha": 91.0
+    },
+    {
+      "step": 28,
+      "wind_speed_mps": 9.72,
+      "wind_from_deg": 185.4,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            0,
+            0
+          ],
+          "cap": 8,
+          "cool_min": 20.0,
+          "status": "COOLDOWN",
+          "target": [
+            0,
+            0
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            29,
+            29
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            0,
+            63
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            32,
+            19
+          ],
+          "cap": 1,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            33,
+            18
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            63,
+            63
+          ],
+          "cap": 6,
+          "cool_min": 15.0,
+          "status": "COOLDOWN",
+          "target": [
+            63,
+            63
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            35,
+            25
+          ],
+          "cap": 2,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            36,
+            25
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            32,
+            0
+          ],
+          "cap": 9,
+          "cool_min": 25.0,
+          "status": "COOLDOWN",
+          "target": [
+            32,
+            0
+          ]
+        }
+      ],
+      "burned_ha": 100.0
+    },
+    {
+      "step": 30,
+      "wind_speed_mps": 9.84,
+      "wind_from_deg": 190.0,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            0,
+            0
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "COOLDOWN",
+          "target": [
+            0,
+            0
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            20,
+            39
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            0,
+            63
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            38,
+            16
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            63,
+            0
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            63,
+            63
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "COOLDOWN",
+          "target": [
+            63,
+            63
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            35,
+            24
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "DEPLETED",
+          "target": [
+            36,
+            23
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            32,
+            0
+          ],
+          "cap": 9,
+          "cool_min": 5.0,
+          "status": "COOLDOWN",
+          "target": [
+            32,
+            0
+          ]
+        }
+      ],
+      "burned_ha": 119.0
+    },
+    {
+      "step": 32,
+      "wind_speed_mps": 9.91,
+      "wind_from_deg": 192.7,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            14,
+            7
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            28,
+            14
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            10,
+            49
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            0,
+            63
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            49,
+            10
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            63,
+            0
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            54,
+            48
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            40,
+            26
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            26,
+            28
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            0,
+            32
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            32,
+            8
+          ],
+          "cap": 9,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            31,
+            12
+          ]
+        }
+      ],
+      "burned_ha": 144.0
+    },
+    {
+      "step": 34,
+      "wind_speed_mps": 9.94,
+      "wind_from_deg": 193.4,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            27,
+            13
+          ],
+          "cap": 7,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            28,
+            14
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            0,
+            59
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            0,
+            63
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            58,
+            3
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            63,
+            0
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            45,
+            33
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            42,
+            26
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            15,
+            30
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            0,
+            32
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            32,
+            12
+          ],
+          "cap": 7,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            31,
+            12
+          ]
+        }
+      ],
+      "burned_ha": 174.0
+    },
+    {
+      "step": 36,
+      "wind_speed_mps": 9.99,
+      "wind_from_deg": 194.9,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            30,
+            14
+          ],
+          "cap": 5,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            31,
+            15
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            0,
+            63
+          ],
+          "cap": 10,
+          "cool_min": 30.0,
+          "status": "COOLDOWN",
+          "target": [
+            0,
+            63
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            63,
+            0
+          ],
+          "cap": 12,
+          "cool_min": 35.0,
+          "status": "COOLDOWN",
+          "target": [
+            63,
+            0
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            44,
+            27
+          ],
+          "cap": 4,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            43,
+            26
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            4,
+            31
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            0,
+            32
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            32,
+            12
+          ],
+          "cap": 5,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            32,
+            13
+          ]
+        }
+      ],
+      "burned_ha": 203.0
+    }
+  ],
+  "CAL01__cvar_uncertainty_hungarian": [
+    {
+      "step": 2,
+      "wind_speed_mps": 6.46,
+      "wind_from_deg": 68.0,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            0,
+            0
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            0,
+            63
+          ],
+          "cap": 10,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            63,
+            0
+          ],
+          "cap": 12,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            63,
+            63
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            0,
+            32
+          ],
+          "cap": 14,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            32,
+            0
+          ],
+          "cap": 9,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        }
+      ],
+      "burned_ha": 2.0
+    },
+    {
+      "step": 4,
+      "wind_speed_mps": 6.5,
+      "wind_from_deg": 67.9,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            0,
+            0
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            0,
+            63
+          ],
+          "cap": 10,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            63,
+            0
+          ],
+          "cap": 12,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            63,
+            63
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            0,
+            32
+          ],
+          "cap": 14,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            32,
+            0
+          ],
+          "cap": 9,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        }
+      ],
+      "burned_ha": 4.0
+    },
+    {
+      "step": 6,
+      "wind_speed_mps": 6.57,
+      "wind_from_deg": 69.3,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            0,
+            0
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            0,
+            63
+          ],
+          "cap": 10,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            63,
+            0
+          ],
+          "cap": 12,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            63,
+            63
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            0,
+            32
+          ],
+          "cap": 14,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            32,
+            0
+          ],
+          "cap": 9,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        }
+      ],
+      "burned_ha": 9.0
+    },
+    {
+      "step": 8,
+      "wind_speed_mps": 6.64,
+      "wind_from_deg": 70.2,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            0,
+            0
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            0,
+            63
+          ],
+          "cap": 10,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            63,
+            0
+          ],
+          "cap": 12,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            63,
+            63
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            0,
+            32
+          ],
+          "cap": 14,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            32,
+            0
+          ],
+          "cap": 9,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        }
+      ],
+      "burned_ha": 19.0
+    },
+    {
+      "step": 10,
+      "wind_speed_mps": 6.72,
+      "wind_from_deg": 70.6,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            0,
+            0
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            0,
+            63
+          ],
+          "cap": 10,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            63,
+            0
+          ],
+          "cap": 12,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            63,
+            63
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            0,
+            32
+          ],
+          "cap": 14,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            32,
+            0
+          ],
+          "cap": 9,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        }
+      ],
+      "burned_ha": 34.0
+    },
+    {
+      "step": 12,
+      "wind_speed_mps": 6.78,
+      "wind_from_deg": 71.6,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            7,
+            3
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            28,
+            23
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            5,
+            58
+          ],
+          "cap": 10,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            25,
+            28
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            58,
+            4
+          ],
+          "cap": 12,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            31,
+            27
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            56,
+            58
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            30,
+            34
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            4,
+            29
+          ],
+          "cap": 14,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            24,
+            26
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            31,
+            8
+          ],
+          "cap": 9,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            27,
+            23
+          ]
+        }
+      ],
+      "burned_ha": 50.0
+    },
+    {
+      "step": 14,
+      "wind_speed_mps": 6.88,
+      "wind_from_deg": 72.3,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            19,
+            14
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            26,
+            22
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            14,
+            48
+          ],
+          "cap": 10,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            23,
+            26
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            50,
+            12
+          ],
+          "cap": 12,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            32,
+            27
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            42,
+            44
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            30,
+            34
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            14,
+            26
+          ],
+          "cap": 14,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            23,
+            24
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            30,
+            20
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            29,
+            21
+          ]
+        }
+      ],
+      "burned_ha": 66.0
+    },
+    {
+      "step": 16,
+      "wind_speed_mps": 7.01,
+      "wind_from_deg": 72.7,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            25,
+            21
+          ],
+          "cap": 7,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            25,
+            22
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            24,
+            39
+          ],
+          "cap": 10,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            29,
+            34
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            40,
+            19
+          ],
+          "cap": 12,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            31,
+            25
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            34,
+            29
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            33,
+            26
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            20,
+            25
+          ],
+          "cap": 13,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            21,
+            24
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            28,
+            21
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            29,
+            22
+          ]
+        }
+      ],
+      "burned_ha": 86.0
+    },
+    {
+      "step": 18,
+      "wind_speed_mps": 7.23,
+      "wind_from_deg": 72.7,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            23,
+            21
+          ],
+          "cap": 5,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            22,
+            22
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            28,
+            35
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            29,
+            34
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            34,
+            24
+          ],
+          "cap": 11,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            33,
+            25
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            34,
+            27
+          ],
+          "cap": 4,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            33,
+            26
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            21,
+            26
+          ],
+          "cap": 11,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            22,
+            25
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            31,
+            24
+          ],
+          "cap": 4,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            32,
+            25
+          ]
+        }
+      ],
+      "burned_ha": 79.0
+    },
+    {
+      "step": 20,
+      "wind_speed_mps": 7.33,
+      "wind_from_deg": 72.7,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            22,
+            24
+          ],
+          "cap": 3,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            23,
+            23
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            28,
+            33
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            28,
+            32
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            33,
+            28
+          ],
+          "cap": 9,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            33,
+            29
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            34,
+            31
+          ],
+          "cap": 2,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            33,
+            32
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            21,
+            26
+          ],
+          "cap": 9,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            21,
+            26
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            25,
+            28
+          ],
+          "cap": 2,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            24,
+            29
+          ]
+        }
+      ],
+      "burned_ha": 70.0
+    },
+    {
+      "step": 22,
+      "wind_speed_mps": 8.37,
+      "wind_from_deg": 110.0,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            24,
+            26
+          ],
+          "cap": 1,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            25,
+            25
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            30,
+            31
+          ],
+          "cap": 4,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            29,
+            32
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            32,
+            27
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            34,
+            31
+          ],
+          "cap": 1,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            21,
+            29
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            24,
+            28
+          ],
+          "cap": 1,
+          "cool_min": 0.0,
+          "status": "IDLE",
+          "target": null
+        }
+      ],
+      "burned_ha": 62.0
+    },
+    {
+      "step": 24,
+      "wind_speed_mps": 8.37,
+      "wind_from_deg": 110.0,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            18,
+            16
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            0,
+            0
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            28,
+            40
+          ],
+          "cap": 2,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            28,
+            40
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            37,
+            16
+          ],
+          "cap": 7,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            40,
+            13
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            46,
+            34
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            63,
+            63
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            17,
+            34
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            17,
+            34
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            22,
+            40
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "DEPLETED",
+          "target": [
+            23,
+            41
+          ]
+        }
+      ],
+      "burned_ha": 62.0
+    },
+    {
+      "step": 26,
+      "wind_speed_mps": 9.6,
+      "wind_from_deg": 185.5,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            6,
+            6
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            0,
+            0
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            28,
+            51
+          ],
+          "cap": 1,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            28,
+            51
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            39,
+            14
+          ],
+          "cap": 5,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            40,
+            13
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            55,
+            49
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            63,
+            63
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            13,
+            43
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            7,
+            48
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            27,
+            26
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            32,
+            0
+          ]
+        }
+      ],
+      "burned_ha": 62.0
+    },
+    {
+      "step": 28,
+      "wind_speed_mps": 9.72,
+      "wind_from_deg": 185.4,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            0,
+            0
+          ],
+          "cap": 8,
+          "cool_min": 30.0,
+          "status": "REFILLING",
+          "target": [
+            0,
+            0
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            27,
+            55
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            0,
+            63
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            42,
+            4
+          ],
+          "cap": 3,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            42,
+            4
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            63,
+            63
+          ],
+          "cap": 6,
+          "cool_min": 25.0,
+          "status": "REFILLING",
+          "target": [
+            63,
+            63
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            11,
+            47
+          ],
+          "cap": 5,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            11,
+            47
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            30,
+            11
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            32,
+            0
+          ]
+        }
+      ],
+      "burned_ha": 62.0
+    },
+    {
+      "step": 30,
+      "wind_speed_mps": 9.84,
+      "wind_from_deg": 190.0,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            0,
+            0
+          ],
+          "cap": 8,
+          "cool_min": 10.0,
+          "status": "COOLDOWN",
+          "target": [
+            0,
+            0
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            16,
+            62
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            0,
+            63
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            40,
+            4
+          ],
+          "cap": 1,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            40,
+            4
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            63,
+            63
+          ],
+          "cap": 6,
+          "cool_min": 5.0,
+          "status": "COOLDOWN",
+          "target": [
+            63,
+            63
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            15,
+            56
+          ],
+          "cap": 5,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            14,
+            60
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            32,
+            0
+          ],
+          "cap": 9,
+          "cool_min": 35.0,
+          "status": "REFILLING",
+          "target": [
+            32,
+            0
+          ]
+        }
+      ],
+      "burned_ha": 62.0
+    },
+    {
+      "step": 32,
+      "wind_speed_mps": 9.91,
+      "wind_from_deg": 192.7,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            1,
+            1
+          ],
+          "cap": 7,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            1,
+            1
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            1,
+            63
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            0,
+            63
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            48,
+            2
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            63,
+            0
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            56,
+            58
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            48,
+            48
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            17,
+            58
+          ],
+          "cap": 4,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            21,
+            58
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            32,
+            0
+          ],
+          "cap": 9,
+          "cool_min": 15.0,
+          "status": "COOLDOWN",
+          "target": [
+            32,
+            0
+          ]
+        }
+      ],
+      "burned_ha": 62.0
+    },
+    {
+      "step": 34,
+      "wind_speed_mps": 9.94,
+      "wind_from_deg": 193.4,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            15,
+            4
+          ],
+          "cap": 6,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            22,
+            2
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            0,
+            63
+          ],
+          "cap": 10,
+          "cool_min": 30.0,
+          "status": "COOLDOWN",
+          "target": [
+            0,
+            63
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            61,
+            1
+          ],
+          "cap": 0,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            63,
+            0
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            54,
+            54
+          ],
+          "cap": 4,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            54,
+            54
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            24,
+            56
+          ],
+          "cap": 4,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            26,
+            53
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            32,
+            0
+          ],
+          "cap": 9,
+          "cool_min": 0.0,
+          "status": "COOLDOWN",
+          "target": [
+            32,
+            0
+          ]
+        }
+      ],
+      "burned_ha": 62.0
+    },
+    {
+      "step": 36,
+      "wind_speed_mps": 9.99,
+      "wind_from_deg": 194.9,
+      "units": [
+        {
+          "unit_id": "U1",
+          "pos": [
+            29,
+            3
+          ],
+          "cap": 5,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            29,
+            3
+          ]
+        },
+        {
+          "unit_id": "U2",
+          "pos": [
+            0,
+            63
+          ],
+          "cap": 10,
+          "cool_min": 10.0,
+          "status": "COOLDOWN",
+          "target": [
+            0,
+            63
+          ]
+        },
+        {
+          "unit_id": "U3",
+          "pos": [
+            63,
+            0
+          ],
+          "cap": 12,
+          "cool_min": 35.0,
+          "status": "COOLDOWN",
+          "target": [
+            63,
+            0
+          ]
+        },
+        {
+          "unit_id": "U4",
+          "pos": [
+            56,
+            62
+          ],
+          "cap": 2,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            56,
+            62
+          ]
+        },
+        {
+          "unit_id": "U5",
+          "pos": [
+            24,
+            52
+          ],
+          "cap": 2,
+          "cool_min": 0.0,
+          "status": "SUPPRESSING",
+          "target": [
+            24,
+            52
+          ]
+        },
+        {
+          "unit_id": "U6",
+          "pos": [
+            33,
+            6
+          ],
+          "cap": 8,
+          "cool_min": 0.0,
+          "status": "EN_ROUTE",
+          "target": [
+            31,
+            7
+          ]
+        }
+      ],
+      "burned_ha": 62.0
+    }
+  ]
+}

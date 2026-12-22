@@ -1,0 +1,52 @@
+[
+  {
+    "cutoff_step": 18,
+    "n_particles": 96,
+    "n_resamples": 0,
+    "min_ess": 62.4,
+    "mean_ess": 82.26,
+    "final_ess": 62.4,
+    "n_packets_assimilated": 4027,
+    "latency_ms": 5270.3
+  },
+  {
+    "cutoff_step": 30,
+    "n_particles": 96,
+    "n_resamples": 0,
+    "min_ess": 62.4,
+    "mean_ess": 74.75,
+    "final_ess": 62.4,
+    "n_packets_assimilated": 6661,
+    "latency_ms": 7137.1
+  },
+  {
+    "cutoff_step": 42,
+    "n_particles": 96,
+    "n_resamples": 0,
+    "min_ess": 62.4,
+    "mean_ess": 70.53,
+    "final_ess": 62.4,
+    "n_packets_assimilated": 9225,
+    "latency_ms": 9051.2
+  },
+  {
+    "cutoff_step": 54,
+    "n_particles": 96,
+    "n_resamples": 0,
+    "min_ess": 62.4,
+    "mean_ess": 68.29,
+    "final_ess": 62.4,
+    "n_packets_assimilated": 12111,
+    "latency_ms": 11130.8
+  },
+  {
+    "cutoff_step": 66,
+    "n_particles": 96,
+    "n_resamples": 0,
+    "min_ess": 62.4,
+    "mean_ess": 67.44,
+    "final_ess": 62.4,
+    "n_packets_assimilated": 15142,
+    "latency_ms": 12164.2
+  }
+]

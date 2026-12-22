@@ -1,0 +1,41 @@
+{
+  "scenario_id": "CAL01",
+  "cutoff_step": 66,
+  "last_observed_step": 66,
+  "stale_steps": 0,
+  "current_wind_speed_mps": 7.62,
+  "current_wind_from_deg": 27.5,
+  "current_temp_c": 26.9,
+  "current_humidity_pct": 42.58,
+  "current_wd_spread_deg": 15.3,
+  "detected_wind_shifts": [
+    {
+      "step": 21,
+      "from_deg": 72.7,
+      "to_deg": 110.0,
+      "delta_deg": 37.2
+    },
+    {
+      "step": 24,
+      "from_deg": 110.0,
+      "to_deg": 185.6,
+      "delta_deg": 75.6
+    },
+    {
+      "step": 45,
+      "from_deg": 194.9,
+      "to_deg": 148.3,
+      "delta_deg": 46.6
+    },
+    {
+      "step": 48,
+      "from_deg": 148.3,
+      "to_deg": 40.4,
+      "delta_deg": 107.9
+    }
+  ],
+  "outage_steps": [
+    66
+  ],
+  "mean_station_count": 49.74
+}

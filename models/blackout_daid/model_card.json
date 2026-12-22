@@ -1,0 +1,58 @@
+{
+  "model_name": "fireline_blackout_adaptive_pf_daid",
+  "version": "1.0.0",
+  "serialization_policy": "JSON + NPZ (no pickle/joblib/dill)",
+  "source_notice": "Synthetic benchmark only \u2014 PS1_THE_BLACKOUT_Wind_Shift_Datasets.zip",
+  "transition_params_sha256": "ba66d1a461d47a4d6381fbfb6d29cf80055995180dc94c332730ed7ab837373c",
+  "daid_calibrator_sha256": "6e01bf8c99daa88c5c8a259e21702fe11170338b4748436786a62d1e486fe001",
+  "transition_cv_metrics": {
+    "n_rows": 11700,
+    "n_scenarios": 120,
+    "cv_scheme": "5-fold GroupKFold by scenario_id",
+    "logistic_oof_auroc": 0.83273,
+    "logistic_oof_logloss": 0.37094,
+    "logistic_oof_brier": 0.1165,
+    "hgb_oof_auroc": 0.81909,
+    "hgb_oof_logloss": 0.38506,
+    "hgb_oof_brier": 0.12026
+  },
+  "cal01_calibration_search": {
+    "best_burn_duration_steps": 6,
+    "best_b0_calibration_shift": -0.22,
+    "best_combined_brier": 0.04458
+  },
+  "daid_calibrator_loco_cv": {
+    "burning_now": {
+      "raw_pf_brier": 0.04974,
+      "calibrated_loco_brier": 0.04942,
+      "delta_brier": -0.00032,
+      "use_calibrated": true
+    },
+    "affected_now": {
+      "raw_pf_brier": 0.04433,
+      "calibrated_loco_brier": 0.04144,
+      "delta_brier": -0.00289,
+      "use_calibrated": true
+    },
+    "new_affected_3": {
+      "raw_pf_brier": 0.03704,
+      "calibrated_loco_brier": 0.03694,
+      "delta_brier": -0.0001,
+      "use_calibrated": false
+    },
+    "new_affected_6": {
+      "raw_pf_brier": 0.05739,
+      "calibrated_loco_brier": 0.05702,
+      "delta_brier": -0.00036,
+      "use_calibrated": true
+    }
+  },
+  "selected_blind_method": "adaptive_pf_daid_calibrated",
+  "full_pipeline_runtime_s": 265.86,
+  "limitations": [
+    "Only 1 labeled scenario (CAL01) is supplied; BLIND01 and BLIND02 ground truth is withheld.",
+    "Burn duration (6 steps) and global logit shift were calibrated on CAL01 (2 scalar parameters over 20,480 cells).",
+    "Containment benchmark uses simulated partial-observability episodes (counterfactual only, not real-world ops).",
+    "Synthetic benchmark only \u2014 real Nilgiris wildfire calibration would require field incident logs."
+  ]
+}

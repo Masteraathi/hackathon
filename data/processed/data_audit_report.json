@@ -1,0 +1,163 @@
+{
+  "source_type": "synthetic_official_benchmark",
+  "source_notice": "Synthetic benchmark only \u2014 PS1_THE_BLACKOUT_Wind_Shift_Datasets.zip",
+  "raw_file_manifest": {
+    "calibration_truth.csv": {
+      "bytes": 512096,
+      "rows": 20480,
+      "cols": 8,
+      "sha256": "714e413e4e30ccad68e75dfad3582c51ed493f14183b1fc38169b50d390a41fa"
+    },
+    "checkpoints.csv": {
+      "bytes": 363,
+      "rows": 15,
+      "cols": 5,
+      "sha256": "822e009f9234b89cec03f8d5c046615c6830458cf98e1792b0cfb9ce3937db77"
+    },
+    "scenario_catalog.csv": {
+      "bytes": 148,
+      "rows": 3,
+      "cols": 5,
+      "sha256": "540100748f91166cc35e2cc0b4a731c93c2ec1f11d9a56a948f528502fc9f166"
+    },
+    "sensor_sources.csv": {
+      "bytes": 409,
+      "rows": 4,
+      "cols": 4,
+      "sha256": "89c02ed44e4312fccf2f9d032e92047094d2f8caa26d962314a6f44cbb246975"
+    },
+    "thermal_packets.csv": {
+      "bytes": 3693413,
+      "rows": 60533,
+      "cols": 9,
+      "sha256": "1ab771d23b1eb62fd5d2da2c8622960797a455d2cf562829a221edbd40bf8071"
+    },
+    "weather_packets.csv": {
+      "bytes": 298769,
+      "rows": 4087,
+      "cols": 12,
+      "sha256": "038e5ea616394e53b2ee4a2889aa9b0b0474c5372277e16fe5e4cb5815347464"
+    },
+    "core_reference/historical_transitions.csv": {
+      "bytes": 422732,
+      "rows": 12120,
+      "cols": 7,
+      "sha256": "6d9e1701bd7a789b891dc5e61c5715a72f71d27877876ae40f7bffce459e3744"
+    },
+    "core_reference/resources.csv": {
+      "bytes": 169,
+      "rows": 6,
+      "cols": 5,
+      "sha256": "97c6b4686413ea65eed007c21b7bf5c688ba43d4c2e9709f4e134b7fab1e3d7b"
+    },
+    "core_reference/terrain.csv": {
+      "bytes": 183777,
+      "rows": 4186,
+      "cols": 8,
+      "sha256": "8429997840ac8ef97a2fe3c2a8e53d4553e62d5b45076f6bb939e1f9296e73ca"
+    },
+    "core_reference/weather.csv": {
+      "bytes": 70857,
+      "rows": 1571,
+      "cols": 9,
+      "sha256": "0754c27a5d2428b8646ae12b848071268e60338eb886f53a8ae46dabf18233ab"
+    }
+  },
+  "terrain": {
+    "raw_rows": 4186,
+    "clean_rows": 4096,
+    "exact_duplicates_removed": 90,
+    "duplicate_cell_ids_removed": 90,
+    "elevation_ft_to_m_converted": 180,
+    "elevation_m_range": [
+      1482.14,
+      2343.32
+    ],
+    "fuel_sentinels_imputed": 70,
+    "fuel_imputation_value_median": 0.544,
+    "moisture_nulls_imputed": 130,
+    "moisture_imputation_value_median": 0.242,
+    "rock_cells_non_burnable": 206,
+    "burnable_cells": 3890,
+    "coord_max_error_m": {
+      "x_m": 0.0,
+      "y_m": 0.0
+    }
+  },
+  "thermal_packets": {
+    "raw_rows": 60533,
+    "dedup_rows": 59179,
+    "exact_duplicates_removed": 1354,
+    "conflicting_duplicate_ids": 0,
+    "pct_to_fraction_converted": 27162,
+    "unknown_unit_rows": 0,
+    "quality_flag_counts": {
+      "valid": 54167,
+      "sentinel_neg999": 2049,
+      "missing_nan": 1923,
+      "invalid_gt_1": 684,
+      "invalid_negative": 356
+    },
+    "valid_rate": 0.9153,
+    "latency_steps_quantiles": {
+      "0.0": 0.0,
+      "0.25": 1.0,
+      "0.5": 2.0,
+      "0.75": 3.0,
+      "0.95": 9.0,
+      "1.0": 12.0
+    },
+    "negative_latency_violations": 0,
+    "per_scenario_counts": {
+      "BLIND02": 19739,
+      "CAL01": 19732,
+      "BLIND01": 19708
+    },
+    "per_source_counts": {
+      "GROUND_A": 18492,
+      "SAT_A": 13642,
+      "DRONE_A": 13635,
+      "DRONE_B": 13410
+    }
+  },
+  "weather_packets": {
+    "raw_rows": 4087,
+    "dedup_rows": 3916,
+    "exact_duplicates_removed": 171,
+    "conflicting_duplicate_ids": 0,
+    "kmh_to_ms_converted": 1972,
+    "invalid_wind_speed": 351,
+    "invalid_wind_deg": 343,
+    "invalid_temp_c": 248,
+    "invalid_humidity_pct": 315,
+    "latency_steps_quantiles": {
+      "0.0": 0.0,
+      "0.25": 0.0,
+      "0.5": 1.0,
+      "0.75": 3.0,
+      "0.95": 8.0,
+      "1.0": 12.0
+    },
+    "negative_latency_violations": 0
+  },
+  "historical_transitions": {
+    "raw_rows": 12120,
+    "dedup_rows": 12000,
+    "exact_duplicates_removed": 120,
+    "rows_dropped_missing_moisture": 300,
+    "clean_rows": 11700,
+    "n_scenarios": 120,
+    "positive_ignition_rate": 0.1971
+  },
+  "reference_weather": {
+    "raw_rows": 1571,
+    "dedup_rows": 1536,
+    "null_wind_speed": 75,
+    "hours_covered": [
+      0,
+      23
+    ]
+  },
+  "calibration_truth_rows": 20480,
+  "checkpoints_count": 15
+}

@@ -1,0 +1,14 @@
+# Runtime dependencies for THE FIRELINE Unified Streamlit Platform (app.py)
+# Note: lightgbm and xgboost are optional (lazy-imported only when installed).
+numpy>=2.0
+scipy>=1.11
+pandas>=2.2
+scikit-learn>=1.6
+joblib>=1.4
+pydantic>=2.0
+PyYAML>=6.0
+jsonschema>=4.18
+matplotlib>=3.8
+altair>=5.0
+streamlit>=1.52
+requests>=2.31

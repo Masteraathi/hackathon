@@ -1,0 +1,127 @@
+{
+  "best_burn_duration_steps": 6,
+  "best_b0_calibration_shift": -0.22,
+  "best_combined_brier": 0.04458,
+  "grid_search": [
+    {
+      "burn_duration_steps": 5,
+      "b0_calibration_shift": -0.3,
+      "mean_brier_affected": 0.05486,
+      "mean_brier_burning": 0.05102,
+      "combined_brier": 0.05294,
+      "mean_iou_affected": 0.752
+    },
+    {
+      "burn_duration_steps": 5,
+      "b0_calibration_shift": -0.22,
+      "mean_brier_affected": 0.04414,
+      "mean_brier_burning": 0.04883,
+      "combined_brier": 0.04649,
+      "mean_iou_affected": 0.8091
+    },
+    {
+      "burn_duration_steps": 5,
+      "b0_calibration_shift": -0.16,
+      "mean_brier_affected": 0.0416,
+      "mean_brier_burning": 0.04884,
+      "combined_brier": 0.04522,
+      "mean_iou_affected": 0.8175
+    },
+    {
+      "burn_duration_steps": 5,
+      "b0_calibration_shift": -0.1,
+      "mean_brier_affected": 0.04391,
+      "mean_brier_burning": 0.05072,
+      "combined_brier": 0.04732,
+      "mean_iou_affected": 0.8104
+    },
+    {
+      "burn_duration_steps": 5,
+      "b0_calibration_shift": 0.0,
+      "mean_brier_affected": 0.05551,
+      "mean_brier_burning": 0.05689,
+      "combined_brier": 0.0562,
+      "mean_iou_affected": 0.7747
+    },
+    {
+      "burn_duration_steps": 6,
+      "b0_calibration_shift": -0.3,
+      "mean_brier_affected": 0.04461,
+      "mean_brier_burning": 0.04854,
+      "combined_brier": 0.04658,
+      "mean_iou_affected": 0.7946
+    },
+    {
+      "burn_duration_steps": 6,
+      "b0_calibration_shift": -0.22,
+      "mean_brier_affected": 0.04121,
+      "mean_brier_burning": 0.04795,
+      "combined_brier": 0.04458,
+      "mean_iou_affected": 0.8244
+    },
+    {
+      "burn_duration_steps": 6,
+      "b0_calibration_shift": -0.16,
+      "mean_brier_affected": 0.04221,
+      "mean_brier_burning": 0.04854,
+      "combined_brier": 0.04538,
+      "mean_iou_affected": 0.8195
+    },
+    {
+      "burn_duration_steps": 6,
+      "b0_calibration_shift": -0.1,
+      "mean_brier_affected": 0.04637,
+      "mean_brier_burning": 0.05078,
+      "combined_brier": 0.04857,
+      "mean_iou_affected": 0.8034
+    },
+    {
+      "burn_duration_steps": 6,
+      "b0_calibration_shift": 0.0,
+      "mean_brier_affected": 0.06008,
+      "mean_brier_burning": 0.05844,
+      "combined_brier": 0.05926,
+      "mean_iou_affected": 0.7704
+    },
+    {
+      "burn_duration_steps": 7,
+      "b0_calibration_shift": -0.3,
+      "mean_brier_affected": 0.04373,
+      "mean_brier_burning": 0.05023,
+      "combined_brier": 0.04698,
+      "mean_iou_affected": 0.7991
+    },
+    {
+      "burn_duration_steps": 7,
+      "b0_calibration_shift": -0.22,
+      "mean_brier_affected": 0.04129,
+      "mean_brier_burning": 0.04908,
+      "combined_brier": 0.04519,
+      "mean_iou_affected": 0.8251
+    },
+    {
+      "burn_duration_steps": 7,
+      "b0_calibration_shift": -0.16,
+      "mean_brier_affected": 0.04306,
+      "mean_brier_burning": 0.0501,
+      "combined_brier": 0.04658,
+      "mean_iou_affected": 0.8168
+    },
+    {
+      "burn_duration_steps": 7,
+      "b0_calibration_shift": -0.1,
+      "mean_brier_affected": 0.04736,
+      "mean_brier_burning": 0.05209,
+      "combined_brier": 0.04973,
+      "mean_iou_affected": 0.8014
+    },
+    {
+      "burn_duration_steps": 7,
+      "b0_calibration_shift": 0.0,
+      "mean_brier_affected": 0.06184,
+      "mean_brier_burning": 0.06049,
+      "combined_brier": 0.06116,
+      "mean_iou_affected": 0.769
+    }
+  ]
+}

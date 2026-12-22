@@ -1,0 +1,110 @@
+{
+  "runtime_s": 265.86,
+  "selected_blind_method": "adaptive_pf_daid_calibrated",
+  "cal01_top_method": {
+    "method": "pf_no_reliability_ablation",
+    "mean_latency_ms": 8889.9,
+    "burning_now_auroc": 0.93318,
+    "burning_now_auprc": 0.45186,
+    "burning_now_brier": 0.04894,
+    "burning_now_ece": 0.00475,
+    "burning_now_iou": 0.19231,
+    "burning_now_logloss": 0.15332,
+    "affected_now_auroc": 0.98833,
+    "affected_now_auprc": 0.97882,
+    "affected_now_brier": 0.04135,
+    "affected_now_ece": 0.01729,
+    "affected_now_iou": 0.85124,
+    "affected_now_logloss": 0.1363,
+    "new_affected_3_auroc": 0.9093,
+    "new_affected_3_auprc": 0.29277,
+    "new_affected_3_brier": 0.03666,
+    "new_affected_3_ece": 0.00667,
+    "new_affected_3_iou": 0.0,
+    "new_affected_3_logloss": 0.13017,
+    "new_affected_6_auroc": 0.91802,
+    "new_affected_6_auprc": 0.48347,
+    "new_affected_6_brier": 0.05672,
+    "new_affected_6_ece": 0.00896,
+    "new_affected_6_iou": 0.18792,
+    "new_affected_6_logloss": 0.18666,
+    "avg_brier_4targets": 0.04592,
+    "avg_auroc_4targets": 0.93721,
+    "avg_auprc_4targets": 0.55173,
+    "avg_iou_4targets": 0.30787
+  },
+  "daid_loco_report": {
+    "burning_now": {
+      "raw_pf_brier": 0.04974,
+      "calibrated_loco_brier": 0.04942,
+      "delta_brier": -0.00032,
+      "use_calibrated": true
+    },
+    "affected_now": {
+      "raw_pf_brier": 0.04433,
+      "calibrated_loco_brier": 0.04144,
+      "delta_brier": -0.00289,
+      "use_calibrated": true
+    },
+    "new_affected_3": {
+      "raw_pf_brier": 0.03704,
+      "calibrated_loco_brier": 0.03694,
+      "delta_brier": -0.0001,
+      "use_calibrated": false
+    },
+    "new_affected_6": {
+      "raw_pf_brier": 0.05739,
+      "calibrated_loco_brier": 0.05702,
+      "delta_brier": -0.00036,
+      "use_calibrated": true
+    }
+  },
+  "blind_total_rows": 40960,
+  "blind_total_coherence_violations": 0,
+  "containment_summary": {
+    "no_intervention": {
+      "n_runs": 9,
+      "mean_burned_ha": 745.56,
+      "std_burned_ha": 92.51,
+      "mean_active_end": 263.9,
+      "mean_contained_cells": 0.0,
+      "mean_travel_km": 0.0,
+      "mean_actions": 0.0,
+      "total_hard_violations": 0,
+      "total_burn_safety_entries": 0
+    },
+    "greedy_nearest": {
+      "n_runs": 9,
+      "mean_burned_ha": 257.78,
+      "std_burned_ha": 178.0,
+      "mean_active_end": 96.2,
+      "mean_contained_cells": 69.6,
+      "mean_travel_km": 60.35,
+      "mean_actions": 69.6,
+      "total_hard_violations": 0,
+      "total_burn_safety_entries": 23
+    },
+    "mean_risk_hungarian": {
+      "n_runs": 9,
+      "mean_burned_ha": 64.89,
+      "std_burned_ha": 11.93,
+      "mean_active_end": 0.0,
+      "mean_contained_cells": 69.2,
+      "mean_travel_km": 75.21,
+      "mean_actions": 69.2,
+      "total_hard_violations": 0,
+      "total_burn_safety_entries": 9
+    },
+    "cvar_uncertainty_hungarian": {
+      "n_runs": 9,
+      "mean_burned_ha": 64.78,
+      "std_burned_ha": 11.95,
+      "mean_active_end": 0.0,
+      "mean_contained_cells": 70.7,
+      "mean_travel_km": 74.12,
+      "mean_actions": 70.7,
+      "total_hard_violations": 0,
+      "total_burn_safety_entries": 10
+    }
+  }
+}

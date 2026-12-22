@@ -7,11 +7,10 @@ __pycache__/
 venv/
 dist/
 build/
-runs/*
-!runs/.gitkeep
-data/*
-!data/.gitkeep
-models/*
-!models/.gitkeep
 .env
 *.log
+
+# Exclude superseded/scratch export artifacts (active Streamlit deploy assets stay tracked)
+models/local_sklearn/
+runs/fireline_adaption_bundle/
+runs/fireline_adaption_bundle.zip

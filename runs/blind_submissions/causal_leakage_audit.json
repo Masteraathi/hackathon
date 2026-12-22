@@ -1,0 +1,158 @@
+{
+  "cal01": [
+    {
+      "scenario_id": "CAL01",
+      "cutoff_step": 18,
+      "thermal_available": 4948,
+      "thermal_valid": 4550,
+      "thermal_future_blocked": 14784,
+      "weather_available": 357,
+      "weather_future_blocked": 957,
+      "audit_digest": "73fca3791cca53c929c5727c59e4143f2bd9dcbf912cc175ee3544ca59b338b4"
+    },
+    {
+      "scenario_id": "CAL01",
+      "cutoff_step": 30,
+      "thermal_available": 7851,
+      "thermal_valid": 7184,
+      "thermal_future_blocked": 11881,
+      "weather_available": 530,
+      "weather_future_blocked": 784,
+      "audit_digest": "34ce2e141b54dc5685c9ceee1d6caa6f43102b0a662178c98647abd9f5121832"
+    },
+    {
+      "scenario_id": "CAL01",
+      "cutoff_step": 42,
+      "thermal_available": 10666,
+      "thermal_valid": 9748,
+      "thermal_future_blocked": 9066,
+      "weather_available": 704,
+      "weather_future_blocked": 610,
+      "audit_digest": "fe73119b55bb3b1d75dd92afb9200c984056f966d2719fbc8e2a292d421130ef"
+    },
+    {
+      "scenario_id": "CAL01",
+      "cutoff_step": 54,
+      "thermal_available": 13821,
+      "thermal_valid": 12634,
+      "thermal_future_blocked": 5911,
+      "weather_available": 913,
+      "weather_future_blocked": 401,
+      "audit_digest": "8612e6b31ec6bf20a5f9947dc36d166bd0694cdd037c5da25a50578c3c0f8acd"
+    },
+    {
+      "scenario_id": "CAL01",
+      "cutoff_step": 66,
+      "thermal_available": 17128,
+      "thermal_valid": 15665,
+      "thermal_future_blocked": 2604,
+      "weather_available": 1144,
+      "weather_future_blocked": 170,
+      "audit_digest": "610f69ab0190e3fe03477d0435c64d5119efe58ababca6d8dd2c6841ec529832"
+    }
+  ],
+  "blind": [
+    {
+      "scenario_id": "BLIND01",
+      "cutoff_step": 18,
+      "thermal_available": 4973,
+      "thermal_valid": 4542,
+      "thermal_future_blocked": 14735,
+      "weather_available": 342,
+      "weather_future_blocked": 958,
+      "audit_digest": "eb30f319f64104c4e24b716c4e002502944e48088498e451adbe60a1b8a3981d"
+    },
+    {
+      "scenario_id": "BLIND01",
+      "cutoff_step": 30,
+      "thermal_available": 7980,
+      "thermal_valid": 7289,
+      "thermal_future_blocked": 11728,
+      "weather_available": 513,
+      "weather_future_blocked": 787,
+      "audit_digest": "c684e35e24227b220bf45f772857497af63133ef57f58e694fe149021900c291"
+    },
+    {
+      "scenario_id": "BLIND01",
+      "cutoff_step": 42,
+      "thermal_available": 10683,
+      "thermal_valid": 9756,
+      "thermal_future_blocked": 9025,
+      "weather_available": 700,
+      "weather_future_blocked": 600,
+      "audit_digest": "512fcd94a45cd4b6a6bae50eb936de2f2abfcf2c28d13560ff6db1274e3fe61f"
+    },
+    {
+      "scenario_id": "BLIND01",
+      "cutoff_step": 54,
+      "thermal_available": 13853,
+      "thermal_valid": 12652,
+      "thermal_future_blocked": 5855,
+      "weather_available": 895,
+      "weather_future_blocked": 405,
+      "audit_digest": "1b79073c4462dbc81ba316f6aa0dec1f61d28fdc829a461e447a898b2459108e"
+    },
+    {
+      "scenario_id": "BLIND01",
+      "cutoff_step": 66,
+      "thermal_available": 17105,
+      "thermal_valid": 15652,
+      "thermal_future_blocked": 2603,
+      "weather_available": 1123,
+      "weather_future_blocked": 177,
+      "audit_digest": "474d6c5c869a5ed5dbc5193eaed6eb29313e26739820e02be9718d4382c336e0"
+    },
+    {
+      "scenario_id": "BLIND02",
+      "cutoff_step": 18,
+      "thermal_available": 4971,
+      "thermal_valid": 4554,
+      "thermal_future_blocked": 14768,
+      "weather_available": 337,
+      "weather_future_blocked": 965,
+      "audit_digest": "7ac13c9b4be50ecc0a36ac1e9f507609948a1da04102c9e4e6a677a069c44059"
+    },
+    {
+      "scenario_id": "BLIND02",
+      "cutoff_step": 30,
+      "thermal_available": 7973,
+      "thermal_valid": 7294,
+      "thermal_future_blocked": 11766,
+      "weather_available": 515,
+      "weather_future_blocked": 787,
+      "audit_digest": "fdf48ccf21f819a03fd8e8a5833f40a6b20fd352197ca935c1aa898074b43f9e"
+    },
+    {
+      "scenario_id": "BLIND02",
+      "cutoff_step": 42,
+      "thermal_available": 10727,
+      "thermal_valid": 9813,
+      "thermal_future_blocked": 9012,
+      "weather_available": 689,
+      "weather_future_blocked": 613,
+      "audit_digest": "e4069a08b5701354b63cec8d2a02ed9a5e54bf3243fc1a1653e0e0de2e7c02fc"
+    },
+    {
+      "scenario_id": "BLIND02",
+      "cutoff_step": 54,
+      "thermal_available": 13867,
+      "thermal_valid": 12688,
+      "thermal_future_blocked": 5872,
+      "weather_available": 892,
+      "weather_future_blocked": 410,
+      "audit_digest": "83ee61cddf7856c645b9d3811b0870ba29b8b8115123efa0ae716b446fde2908"
+    },
+    {
+      "scenario_id": "BLIND02",
+      "cutoff_step": 66,
+      "thermal_available": 17104,
+      "thermal_valid": 15695,
+      "thermal_future_blocked": 2635,
+      "weather_available": 1133,
+      "weather_future_blocked": 169,
+      "audit_digest": "d6ae32be15d9521a55b43ef919a1703b1ef2a96f3a533910e067b8bb3081fa7a"
+    }
+  ],
+  "all_checks_passed": true,
+  "rule": "Strictly enforced available_step <= cutoff_step and event_step <= cutoff_step across every slice."
+}

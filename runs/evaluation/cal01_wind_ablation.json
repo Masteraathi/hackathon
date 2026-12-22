@@ -1,0 +1,26 @@
+[
+  {
+    "convention": "img_met",
+    "affected_iou": 0.84714,
+    "affected_brier": 0.04318,
+    "affected_auroc": 0.98736,
+    "burning_brier": 0.05032,
+    "burning_auroc": 0.92582
+  },
+  {
+    "convention": "met_std",
+    "affected_iou": 0.70999,
+    "affected_brier": 0.09026,
+    "affected_auroc": 0.94507,
+    "burning_brier": 0.0718,
+    "burning_auroc": 0.76805
+  },
+  {
+    "convention": "xy_math",
+    "affected_iou": 0.5673,
+    "affected_brier": 0.15261,
+    "affected_auroc": 0.87404,
+    "burning_brier": 0.08086,
+    "burning_auroc": 0.61005
+  }
+]

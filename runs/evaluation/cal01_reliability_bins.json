@@ -1,0 +1,234 @@
+{
+  "burning_now": [
+    {
+      "bin_lo": 0.0,
+      "bin_hi": 0.1,
+      "count": 14912,
+      "mean_pred": 0.0101,
+      "empirical_rate": 0.0073
+    },
+    {
+      "bin_lo": 0.1,
+      "bin_hi": 0.2,
+      "count": 1599,
+      "mean_pred": 0.1466,
+      "empirical_rate": 0.1576
+    },
+    {
+      "bin_lo": 0.2,
+      "bin_hi": 0.3,
+      "count": 1210,
+      "mean_pred": 0.2499,
+      "empirical_rate": 0.286
+    },
+    {
+      "bin_lo": 0.3,
+      "bin_hi": 0.4,
+      "count": 872,
+      "mean_pred": 0.347,
+      "empirical_rate": 0.3509
+    },
+    {
+      "bin_lo": 0.4,
+      "bin_hi": 0.5,
+      "count": 487,
+      "mean_pred": 0.4452,
+      "empirical_rate": 0.4271
+    },
+    {
+      "bin_lo": 0.5,
+      "bin_hi": 0.6,
+      "count": 251,
+      "mean_pred": 0.5432,
+      "empirical_rate": 0.5857
+    },
+    {
+      "bin_lo": 0.6,
+      "bin_hi": 0.7,
+      "count": 93,
+      "mean_pred": 0.6377,
+      "empirical_rate": 0.6022
+    },
+    {
+      "bin_lo": 0.7,
+      "bin_hi": 0.8,
+      "count": 21,
+      "mean_pred": 0.7333,
+      "empirical_rate": 0.7619
+    },
+    {
+      "bin_lo": 0.8,
+      "bin_hi": 0.9,
+      "count": 5,
+      "mean_pred": 0.8323,
+      "empirical_rate": 0.6
+    }
+  ],
+  "affected_now": [
+    {
+      "bin_lo": 0.0,
+      "bin_hi": 0.1,
+      "count": 10935,
+      "mean_pred": 0.0059,
+      "empirical_rate": 0.0071
+    },
+    {
+      "bin_lo": 0.1,
+      "bin_hi": 0.2,
+      "count": 646,
+      "mean_pred": 0.1452,
+      "empirical_rate": 0.1672
+    },
+    {
+      "bin_lo": 0.2,
+      "bin_hi": 0.3,
+      "count": 464,
+      "mean_pred": 0.2501,
+      "empirical_rate": 0.3341
+    },
+    {
+      "bin_lo": 0.3,
+      "bin_hi": 0.4,
+      "count": 454,
+      "mean_pred": 0.3492,
+      "empirical_rate": 0.4207
+    },
+    {
+      "bin_lo": 0.4,
+      "bin_hi": 0.5,
+      "count": 464,
+      "mean_pred": 0.4508,
+      "empirical_rate": 0.5927
+    },
+    {
+      "bin_lo": 0.5,
+      "bin_hi": 0.6,
+      "count": 466,
+      "mean_pred": 0.55,
+      "empirical_rate": 0.7361
+    },
+    {
+      "bin_lo": 0.6,
+      "bin_hi": 0.7,
+      "count": 537,
+      "mean_pred": 0.6504,
+      "empirical_rate": 0.8138
+    },
+    {
+      "bin_lo": 0.7,
+      "bin_hi": 0.8,
+      "count": 703,
+      "mean_pred": 0.7507,
+      "empirical_rate": 0.8962
+    },
+    {
+      "bin_lo": 0.8,
+      "bin_hi": 0.9,
+      "count": 988,
+      "mean_pred": 0.8558,
+      "empirical_rate": 0.9595
+    },
+    {
+      "bin_lo": 0.9,
+      "bin_hi": 1.0,
+      "count": 3793,
+      "mean_pred": 0.9726,
+      "empirical_rate": 0.9926
+    }
+  ],
+  "new_affected_3": [
+    {
+      "bin_lo": 0.0,
+      "bin_hi": 0.1,
+      "count": 16338,
+      "mean_pred": 0.0127,
+      "empirical_rate": 0.0144
+    },
+    {
+      "bin_lo": 0.1,
+      "bin_hi": 0.2,
+      "count": 2140,
+      "mean_pred": 0.1447,
+      "empirical_rate": 0.1636
+    },
+    {
+      "bin_lo": 0.2,
+      "bin_hi": 0.3,
+      "count": 805,
+      "mean_pred": 0.2391,
+      "empirical_rate": 0.2932
+    },
+    {
+      "bin_lo": 0.3,
+      "bin_hi": 0.4,
+      "count": 159,
+      "mean_pred": 0.3312,
+      "empirical_rate": 0.4403
+    },
+    {
+      "bin_lo": 0.4,
+      "bin_hi": 0.5,
+      "count": 8,
+      "mean_pred": 0.4315,
+      "empirical_rate": 0.75
+    }
+  ],
+  "new_affected_6": [
+    {
+      "bin_lo": 0.0,
+      "bin_hi": 0.1,
+      "count": 14323,
+      "mean_pred": 0.0161,
+      "empirical_rate": 0.0096
+    },
+    {
+      "bin_lo": 0.1,
+      "bin_hi": 0.2,
+      "count": 1849,
+      "mean_pred": 0.1481,
+      "empirical_rate": 0.1709
+    },
+    {
+      "bin_lo": 0.2,
+      "bin_hi": 0.3,
+      "count": 1452,
+      "mean_pred": 0.2484,
+      "empirical_rate": 0.2707
+    },
+    {
+      "bin_lo": 0.3,
+      "bin_hi": 0.4,
+      "count": 1047,
+      "mean_pred": 0.3461,
+      "empirical_rate": 0.3734
+    },
+    {
+      "bin_lo": 0.4,
+      "bin_hi": 0.5,
+      "count": 551,
+      "mean_pred": 0.4403,
+      "empirical_rate": 0.5245
+    },
+    {
+      "bin_lo": 0.5,
+      "bin_hi": 0.6,
+      "count": 194,
+      "mean_pred": 0.5415,
+      "empirical_rate": 0.7062
+    },
+    {
+      "bin_lo": 0.6,
+      "bin_hi": 0.7,
+      "count": 30,
+      "mean_pred": 0.6329,
+      "empirical_rate": 0.8667
+    },
+    {
+      "bin_lo": 0.7,
+      "bin_hi": 0.8,
+      "count": 4,
+      "mean_pred": 0.7332,
+      "empirical_rate": 1.0
+    }
+  ]
+}

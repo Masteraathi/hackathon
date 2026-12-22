@@ -31,6 +31,7 @@ class TestMPCAnd3D(unittest.TestCase):
         snap = r.snapshots[-1]
         deck = build_3d_terrain_deck(snap.fire_state, self.scenario, risk_map=snap.risk_map)
         spec = json.loads(deck.to_json())
+        self.assertIsNone(spec.get("mapProvider"))
         self.assertIsNone(spec.get("mapStyle"))
         self.assertNotIn("mapbox", json.dumps(spec).lower())
         self.assertNotIn("https://", json.dumps(spec).lower())

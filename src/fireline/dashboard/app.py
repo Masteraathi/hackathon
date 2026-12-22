@@ -293,7 +293,7 @@ with tab_replay:
                     layer_mode="ML ignition risk" if sel_layer == "ML ignition risk" else "Fire state",
                 )
                 st.pydeck_chart(deck, width="stretch", height=440)
-                st.caption("Drag to orbit · Scroll to zoom · Zero external tiles (`map_style=None`)")
+                st.caption("Drag to orbit · Scroll to zoom · Local WebGL 3D extrusion (`map_provider=None`, `map_style=None`; works offline without API keys)")
             elif sel_layer == "Fire state":
                 fig = render_fire_state_figure(
                     replay["fire_states"][step_idx],

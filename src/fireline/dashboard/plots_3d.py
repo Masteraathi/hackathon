@@ -147,6 +147,7 @@ def build_3d_terrain_deck(
     return pdk.Deck(
         layers=[col_layer, depot_layer],
         initial_view_state=view,
+        map_provider=None,  # Prevent default Carto basemap injection.
         map_style=None,  # Strictly offline — zero external map tile calls.
         tooltip={
             "html": "<b>{status}</b><br/>Cell ({row}, {col})<br/>Elevation: {elev_m} m<br/>Ignition risk: {risk}",
